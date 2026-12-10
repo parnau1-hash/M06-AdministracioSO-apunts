@@ -6,17 +6,17 @@ Aquest resum recull en poques pàgines el que has de saber i fer a la RA3. Per a
 
 ## La idea en un paràgraf
 
-La RA3 és fer que el sistema **treballi sol**. Per una banda, **planificar tasques**: el Proxmox del grup s'apaga sol en acabar la jornada (b.1) i ho has comprovat abans (b.2); les màquines fan **còpies de seguretat periòdiques** (d.2 i, amb l'eina gràfica de Proxmox, g.1) i hi ha un **manual** per crear-les i restaurar-les (h.1). Per l'altra, **desplegar automàticament** la infraestructura: el **Vagrantfile** crea US1–US4 amb les quatre xarxes i el pont **br0** (d.1 i I.1), i **Ansible** (controlador a US1) hi instal·la els serveis (I.2–I.5). La regla: **programat ≠ executat ≠ verificat ≠ documentat**.
+La RA3 és fer que el sistema **treballi sol**. Per una banda, **planificar tasques**: el Proxmox del grup té programada l'apagada en acabar la jornada (b.1, simulada aquest curs) i ho has comprovat abans (b.2); les màquines fan **còpies de seguretat periòdiques** (d.2 i, amb l'eina gràfica de Proxmox, g.1) i hi ha un **manual** per crear-les i restaurar-les (h.1). Per l'altra, **desplegar automàticament** la infraestructura: el **Vagrantfile** crea US1–US4 amb les quatre xarxes i el pont **br0** (d.1 i I.1), i **Ansible** (controlador a US1) hi instal·la els serveis (I.2–I.5). La regla: **programat ≠ executat ≠ verificat ≠ documentat**.
 
 ## Apartats, què fer i com comprovar-ho
 
 | Apartat | Què has de fer | Comprovació principal |
 |---|---|---|
-| b.1 | Timer (o cron) que apaga el Proxmox dl–dv en acabar la jornada, amb `shutdown` i avís | `systemctl list-timers` · l'endemà, `journalctl -t apagada-jornada` i `last -x shutdown` |
-| b.2 | Validar el calendari i provar la tasca sense apagar | `systemd-analyze calendar` · mode prova (`shutdown -k`) · `shutdown -c` |
+| b.1 | Línia de cron (o timer) dl–dv a les 21:00 que fa l'apagada **simulada** del Proxmox (`shutdown -k`: avís i registre) | `cat /etc/cron.d/apagada-jornada` · l'endemà, `journalctl -t apagada-jornada` (línia *SIMULADA* a les 21:00) |
+| b.2 | Validar el calendari i provar la tasca sense apagar | `systemd-analyze calendar` · execució a mà · línia temporal de cron d'aquí a 2 minuts · `shutdown -c` |
 | d.1 | Cada VM descrita sencera al Vagrantfile | `vagrant validate` · `vagrant destroy -f && vagrant up` |
 | d.2 | Còpia diària de paquets, `/etc` i dades d'US1–US4, fora de la VM, amb retenció | `journalctl -t copia-programari` · restaurar un fitxer |
-| g.1 | Tasca de còpia de les VM del CPD a l'NFS del TrueNAS amb la interfície web | Registre de la tasca programada · còpies a l'emmagatzematge |
+| g.1 | Tasca de còpia d'USP1 i del contenidor del Redmine a l'NFS del TrueNAS (10 GB), amb la interfície web i `keep-last=2` | Registre de la tasca programada · compte de l'espai: mida real × 2 + 20 % < espai lliure |
 | h.1 | Manual: què, on, quan, retenció, com es vigila i **com es restaura** | Dues restauracions fetes seguint-lo |
 | I.1 | Vagrantfile: 4 màquines, NAT + Host-Only + Bridge RJ45 + Interna, br0 a US1 | `bridge link` · ping a través de br0 |
 | I.2 | US1: DHCP (reserves), DNS primari + delegació a WS1, Ansible, Apache2, Webalizer, gateway | `dig` des d'un client · `curl` · `ansible all -m ping` |
@@ -66,14 +66,14 @@ qmrestore <fitxer> <ID_NOU> --unique 1        # restaurar una VM
 |---|---|
 | En engegar (o a mitjanit) | Còpia del programari d'US1–US4 (d.2) |
 | Dl–dv 20:00 | Còpia de les VM del CPD (g.1) |
-| Dl–dv 21:00 | Avís d'apagada del Proxmox; s'apaga a les 21:10 (b.1) |
+| Dl–dv 21:00 | Apagada simulada del Proxmox: avís i registre, no s'apaga (b.1) |
 
 ## Els errors més freqüents
 
 1. Programar sense demostrar que s'ha executat sol: falta el registre de l'endemà.
-2. Posar `Persistent=true` al timer de l'apagada: el node s'apaga en engegar-lo.
+2. Fer l'apagada real (paràmetre `real` o `shutdown -h`): aquest curs ha de ser **simulada**, el Proxmox és compartit.
 3. Fer les còpies dins de la mateixa VM, o no restaurar-ne cap.
-4. Incloure el TrueNAS a la còpia de Proxmox (és el destí) o omplir el disc de 10 GB.
+4. Incloure el TrueNAS o el WS1P a la còpia de Proxmox, o no fer el compte de l'espai: el disc és de 10 GB i no s'amplia.
 5. br0 sense mode promiscu, o amb la IP a la targeta en lloc de br0.
 6. Instal·lar serveis a mà: després de `vagrant destroy` no hi són.
 7. FOG amb el seu propi DHCP: dos DHCP a la Host-Only.

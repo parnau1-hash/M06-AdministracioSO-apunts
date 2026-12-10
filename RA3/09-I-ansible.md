@@ -22,7 +22,7 @@ Els mòduls d'Ansible són **idempotents**: si la màquina ja està com cal, no 
 | 1 | **Vagrant** (provisió shell) | Crea les VM i les xarxes; a US1: br0, gateway i DHCP; a totes: l'usuari `ansible` amb la seva clau; a US1: instal·la Ansible | Sense això, Ansible no pot entrar a les màquines (US2–US4 reben la IP del DHCP d'US1) |
 | 2 | **Ansible** (des d'US1) | Tots els serveis: DNS, Apache, Webalizer, NGINX, FOG, iPXE, TFTP… i les còpies de d.2 | És on Ansible aporta: un sol lloc, idempotent, per a les quatre màquines |
 
-*[PENDENT DE CONFIRMAR]* Si ja tens els serveis instal·lats amb els scripts de shell de la RA2 i **es despleguen sols**, els materials ho accepten, sempre que Ansible funcioni a cada màquina i hi apliqui com a mínim el playbook comú (les còpies de d.2) i el de comprovació. Passar els serveis a playbooks és el que recomanem.
+Si ja tens els serveis instal·lats amb els scripts de shell de la RA2 i **es despleguen sols**, també val (criteri del professorat), sempre que Ansible funcioni a cada màquina i hi apliqui com a mínim el playbook comú (les còpies de d.2) i el de comprovació. Passar els serveis a playbooks és el que recomanem.
 
 ## La carpeta del projecte
 

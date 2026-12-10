@@ -42,13 +42,13 @@ Cada apartat val **0, 1 o 3 punts**. Les lletres B, D, G, H i I són **títols d
 - **Una secció per apartat**, amb l'etiqueta (b.1, b.2, …) al títol.
 - **Fitxers de text** (Vagrantfile, playbooks, guions, unitats) a l'annex o al repositori del grup, i no en captura.
 - **Sortides d'ordres** amb el prompt visible (es veu la màquina) i la data (`date` abans de l'ordre).
-- Noms de captures entenedors: `RA3_b1_list-timers.png`, `RA3_g1_tasca-copia.png`.
+- Noms de captures entenedors: `RA3_b1_registre-apagada.png`, `RA3_g1_tasca-copia.png`.
 - Una frase per evidència que digui **què demostra**.
 
 ## Llista de comprovació final
 
-- [ ] Timer d'apagada amb la prova que s'ha executat sol (b.1).
-- [ ] Calendari validat, mode prova, condicions i cancel·lació (b.2).
+- [ ] Apagada simulada amb cron (o timer) i el registre que demostra que s'ha executat sola a les 21:00 (b.1).
+- [ ] Calendari validat, execució a mà, línia temporal de cron, condicions i cancel·lació (b.2).
 - [ ] Vagrantfile comentat i `destroy` + `up` sense passos manuals (d.1).
 - [ ] Còpies del programari a les quatre màquines, retenció i una restauració (d.2).
 - [ ] Tasca de còpia de Proxmox executada sola i còpies a l'NFS (g.1).

@@ -2,7 +2,7 @@
 
 Guia de consulta per a l'alumnat del CFGS ASIX (curs 2026-27). La RA3 té dues parts: **planificar tasques** (apagada automàtica del Proxmox, còpies de seguretat periòdiques i el manual de les còpies) i **desplegar automàticament** la infraestructura de serveis de xarxa amb **Vagrant i Ansible** (US1–US4, les quatre xarxes i el pont br0). **No substitueix la rúbrica oficial ni les indicacions del professorat.**
 
-Versió 1.0 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA3_Guia_alumnat.pdf`](pdf/PR1_M06_RA3_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
+Versió 1.1 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA3_Guia_alumnat.pdf`](pdf/PR1_M06_RA3_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
 
 ## Índex
 

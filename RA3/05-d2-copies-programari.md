@@ -4,7 +4,7 @@
 
 > **Què has de saber:** Planificar i fer còpies automàtiques de la llista de paquets, la configuració i les dades d'US1–US4, amb retenció i prova de restauració.
 
-L'apartat d.2 demana **planificar i fer** còpies de seguretat **periòdiques** del programari instal·lat. *[PENDENT DE CONFIRMAR]* Els materials ho concreten així: a **US1–US4**, cada dia, una còpia de **què hi ha instal·lat** (llista de paquets) i de **com està configurat** (`/etc` i les dades de cada servei), en un lloc **fora de la VM**, amb **retenció** i amb una **prova de restauració**.
+L'apartat d.2 demana **planificar i fer** còpies de seguretat **periòdiques** del programari instal·lat. Aquest curs es concreta així: a **US1–US4**, cada dia, una còpia de **què hi ha instal·lat** (llista de paquets) i de **com està configurat** (`/etc` i les dades de cada servei), en un lloc **fora de la VM**, amb **retenció** i amb una **prova de restauració**.
 
 ## Què es copia i per què
 
@@ -179,9 +179,9 @@ sudo apt-get update && sudo apt-get -y dselect-upgrade
 
 **La base de dades de FOG** (US3): `sudo mysql fog < /mnt/copies/us3/<data>/fog.sql`.
 
-## Opcional: WS1 amb el Programador de tasques
+## I el WS1?
 
-Si vols copiar també WS1 (no ho demana la rúbrica): una tasca setmanal que executi `Backup-GPO -All -Path \\<servidor>\copies\ws1` o `wbadmin start systemstatebackup -backupTarget:E: -quiet`, creada amb el Programador de tasques (pàgina de teoria).
+El WS1 **queda fora** de d.2: l'apartat només demana el programari i la configuració d'US1–US4. El Programador de tasques de Windows es treballa a la pàgina de teoria (i a la demo 2), però no puntua aquí.
 
 ## Errors típics
 

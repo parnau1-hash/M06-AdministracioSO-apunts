@@ -26,6 +26,8 @@ Un **pont** (*bridge*) és un **switch dins de la màquina**: uneix dues targete
 
 Resultat: la xarxa interna del portàtil i la **vmbr0** del Proxmox (192.168.15X.0/24) són **el mateix segment**. US3 pot muntar l'NFS del TrueNAS sense passar per cap router.
 
+El cable va al **switch del grup**. br0 arriba a la **vmbr0**, no a la vmbr1 (192.168.16X.0/24), que és la xarxa independent de dins del CPD (pàgina de context).
+
 ```mermaid
 flowchart LR
   US2["US2 .k2"] --- INT(("xarxa interna<br/>VirtualBox"))
