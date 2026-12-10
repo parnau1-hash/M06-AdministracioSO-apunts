@@ -17,7 +17,7 @@ La RA2 és el **gruix del primer projecte**. Has de demostrar que **tots els ser
 | US3 | FOG, client NFS, Apache2 + MariaDB + PHP | Reserva al DHCP d'US1 |
 | US4 | iPXE, TFTP, Apache2 (arrencada d'UD2), RADIUS | Reserva al DHCP d'US1 |
 
-Tots els serveis s'han d'instal·lar **des del Vagrantfile** (provisió), no a mà. La prova: `vagrant destroy` + `vagrant up` i tot torna igual. **Atenció:** el registre públic de boxes de Vagrant tanca el 31/12/2026: el professorat us donarà el fitxer `.box`.
+Tots els serveis s'han d'instal·lar **des del Vagrantfile** (provisió), no a mà. La prova: `vagrant destroy` + `vagrant up` i tot torna igual. **Atenció:** el registre públic de boxes de Vagrant tanca el 31/12/2026: la box és al servidor en línia de l'institut: `vagrant box add --name pr1/ubuntu-server <URL_BOX_INSTITUT>` amb l'adreça que us doni el professorat.
 
 ## Conceptes clau
 

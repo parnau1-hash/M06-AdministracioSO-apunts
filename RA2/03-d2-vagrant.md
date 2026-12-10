@@ -18,7 +18,7 @@ A l'apartat d.2 el que es demana és exactament això: que els serveis d'US1–U
 | **Provisioner** | Script que configura la VM després de crear-la | `shell` (ordres bash) |
 | **Carpeta compartida** | La carpeta del Vagrantfile es veu dins de la VM com a `/vagrant` | Hi poses els fitxers de configuració |
 
-> **Atenció a les boxes:** el registre públic de boxes de HashiCorp (Vagrant Cloud / HCP Vagrant) **tanca el 31 de desembre de 2026**. A partir de llavors, `vagrant up` no podrà baixar la box automàticament. El professorat us facilitarà el fitxer `.box`; el pas per afegir-lo és a la secció *Afegir una box des d'un fitxer*.
+> **Atenció a les boxes:** el registre públic de boxes de HashiCorp (Vagrant Cloud / HCP Vagrant) **tanca el 31 de desembre de 2026**. A partir de llavors, `vagrant up` no podrà baixar la box automàticament. Per això l'institut té la box del projecte (`pr1-ubuntu-server.box`) al seu **servidor en línia**: el professorat us en donarà l'adreça i la suma SHA-256. El pas per afegir-la és a la secció *Afegir la box de l'institut*.
 
 ### Instal·lació
 
@@ -33,14 +33,18 @@ VBoxManage --version
 
 > **Portàtil amb Linux o macOS:** des de VirtualBox 6.1.28, les xarxes Host-Only només admeten per defecte el rang **192.168.56.0/21** (de 192.168.56.0 a 192.168.63.255). Si el teu grup fa servir 192.168.64.0 o més, crea el fitxer `/etc/vbox/networks.conf` amb la línia `* 192.168.0.0/16` (amb `sudo`). A Windows no cal.
 
-### Afegir una box des d'un fitxer
+### Afegir la box de l'institut
+
+Substitueix `<URL_BOX_INSTITUT>` i `<SHA256_BOX>` pels valors que us doni el professorat:
 
 ```bash
-vagrant box add --name pr1/ubuntu-server ruta/al/fitxer.box
-vagrant box list
+vagrant box add --name pr1/ubuntu-server --checksum-type sha256 --checksum <SHA256_BOX> <URL_BOX_INSTITUT>
+vagrant box list                     # ha de sortir pr1/ubuntu-server (virtualbox, 0)
 ```
 
-Al Vagrantfile, llavors, posaràs `config.vm.box = "pr1/ubuntu-server"`. Si encara pots baixar-la del registre, també funciona `vagrant box add ubuntu/jammy64`.
+Vagrant baixa el fitxer, comprova que la suma coincideix i registra la box amb el nom `pr1/ubuntu-server`. Només cal fer-ho una vegada per portàtil. Al Vagrantfile, llavors, posaràs `config.vm.box = "pr1/ubuntu-server"`.
+
+Si ja tens el fitxer `.box` al disc (per exemple, copiat d'un llapis USB), també el pots afegir directament: `vagrant box add --name pr1/ubuntu-server ruta/al/pr1-ubuntu-server.box`.
 
 ### Un Vagrantfile comentat
 
@@ -53,7 +57,7 @@ HO   = "192.168.6#{GRUP}"        # xarxa Host-Only 192.168.6X.0/24
 INT  = "192.168.15#{GRUP}"       # xarxa interna 192.168.15X.0/24
 
 Vagrant.configure("2") do |config|
-  config.vm.box = "pr1/ubuntu-server"      # o "ubuntu/jammy64"
+  config.vm.box = "pr1/ubuntu-server"      # la box de l'institut
 
   # ---------- US1: DHCP, DNS primari, web, gateway
   config.vm.define "us1", primary: true do |m|
