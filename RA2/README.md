@@ -2,7 +2,7 @@
 
 Guia de consulta per a l'alumnat del CFGS ASIX (curs 2026-27). La RA2 és el **gruix del primer projecte**: has d'iniciar, comprovar i documentar els serveis de xarxa de tota la infraestructura en cinc entorns (portàtil, **Vagrant**, CPD Proxmox, AWS i Isard). **No substitueix la rúbrica oficial ni les indicacions del professorat.**
 
-Versió 1.0 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA2_Guia_alumnat.pdf`](pdf/PR1_M06_RA2_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
+Versió 1.1 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA2_Guia_alumnat.pdf`](pdf/PR1_M06_RA2_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
 
 ## Índex
 

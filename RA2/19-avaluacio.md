@@ -23,7 +23,7 @@ Les files de la rúbrica que no tenen punts (D, E, G, I i Extra) són **títols 
 | **Apartats ordinaris** | **14** | **42** |
 | Extra · Instal·lació de sistemes operatius | Extra.1 – Extra.5 | 15 |
 
-**Moodle** converteix els punts de la rúbrica en una nota sobre 10: el pes de cada apartat és proporcional als seus punts. Com compten els apartats Extra en aquesta nota (si sumen dins del total o com a punts addicionals) t'ho confirmarà el professorat.
+**Moodle** converteix els punts de la rúbrica en una nota sobre 10: el pes de cada apartat és proporcional als seus punts. Els apartats Extra **compten dins del total**: la nota de la RA2 és sobre **57 punts** (42 ordinaris + 15 Extra). Per exemple, 45 punts sobre 57 són un 7,9.
 
 **Vagrant és el centre de la RA2.** Els apartats d.2, g.2, i.1 i i.2 (12 punts) giren al voltant del Vagrantfile, i molta de la feina de d.1 i g.1 hi està relacionada.
 

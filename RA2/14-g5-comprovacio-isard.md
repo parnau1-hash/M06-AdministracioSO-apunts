@@ -26,7 +26,7 @@ sudo tcpdump -ni <IF_PERSONAL> port 69      # la lectura de pxelinux.0 (o bootne
 4. Quan acabi, **treu la xarxa Default de DD1** i comprova que surt a Internet per US2:
 
 ```bash
-ip route                    # default via 192.168.150.1 (US2)
+ip route                    # default via 192.168.15X.1 (US2)
 ping -c2 1.1.1.1 ; ping -c2 deb.debian.org
 tracepath -n 1.1.1.1        # el primer salt és US2
 ```

@@ -70,7 +70,7 @@ Tots els serveis s'han d'instal·lar **des del Vagrantfile** (provisió), no a m
 
 ## Com es puntua
 
-14 apartats ordinaris de **0 / 1 / 3** punts (**42 punts**) i 5 apartats **Extra** (15 punts). Moodle converteix els punts en nota sobre 10; com compten els Extra t'ho confirmarà el professorat. Les files de la rúbrica sense punts són títols de secció. Per tenir el màxim cal que el servei **arrenqui sol**, que ho **provis des d'un client** i que ho **expliquis**.
+14 apartats ordinaris de **0 / 1 / 3** punts (**42 punts**) i 5 apartats **Extra** (15 punts). Moodle converteix els punts en nota sobre 10; els Extra compten dins del total, és a dir, la nota és sobre **57 punts**. Les files de la rúbrica sense punts són títols de secció. Per tenir el màxim cal que el servei **arrenqui sol**, que ho **provis des d'un client** i que ho **expliquis**.
 
 ## Cinc errors que fan perdre punts
 

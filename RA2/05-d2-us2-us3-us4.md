@@ -29,6 +29,18 @@ zone "6X.168.192.in-addr.arpa" {
 // zone "<zona_company>" { type secondary; primaries { <IP_US1_company>; }; file "/var/lib/bind/db.<zona_company>"; };
 ```
 
+#### Secundari de les zones dels companys
+
+Cada company té el seu portàtil amb les mateixes IP que tu a la Host-Only (192.168.6X.11…), així que no hi pots arribar per aquesta xarxa. Hi arribes per la **xarxa Bridge de l'aula**: el seu US1 té una IP de l'aula a l'adaptador Bridge (`enp0s10`, vegeu el client NFS a la pàgina d'US3) i el teu US2 hi surt a través del teu US1, que emmascara per la Bridge.
+
+1. **El company**, al seu US1: afegeix la IP de la seva Bridge a `listen-on` i permet la transferència a la IP de la Bridge del **teu** US1 (és l'adreça amb què arriben les teves peticions, perquè US1 emmascara):
+   `allow-transfer { 192.168.6X.12; <IP_BRIDGE_US1_TEVA>; };` i `also-notify { 192.168.6X.12; <IP_BRIDGE_US1_TEVA>; };`
+2. **Tu**, al teu US2: una zona secundària per a cada company, amb el seu nom de zona i la IP de la Bridge del seu US1:
+   `zone "<xxx.yyy_company>" { type secondary; primaries { <IP_BRIDGE_US1_COMPANY>; }; file "/var/lib/bind/db.<xxx.yyy_company>"; };`
+3. Comprova-ho: `dig @192.168.6X.12 <xxx.yyy_company> SOA +short` ha de donar el mateix serial que el primari del company.
+
+Si les IP de l'aula són dinàmiques, demaneu una reserva o torneu a comprovar-les abans de la demostració.
+
 El fitxer de la zona secundària va a `/var/lib/bind/` perquè l'usuari `bind` hi pot escriure (a `/etc/bind/` no, i AppArmor tampoc ho permet).
 
 ```bash
@@ -94,7 +106,29 @@ echo '<IP_TRUENAS>:/mnt/<pool>/BackUps /mnt/backups nfs defaults,_netdev,nofail 
 sudo mount -a && df -h /mnt/backups
 ```
 
-`_netdev` diu a systemd que és un disc de xarxa (s'ha de muntar després que la xarxa estigui a punt) i `nofail` evita que la VM es quedi encallada a l'arrencada si el TrueNAS no hi és. El TrueNAS és al CPD: com arriba el portàtil fins allà ho heu de concretar amb el professorat. Aquesta és una dependència **entre entorns** per a l'i.2.
+`_netdev` diu a systemd que és un disc de xarxa (s'ha de muntar després que la xarxa estigui a punt) i `nofail` evita que la VM es quedi encallada a l'arrencada si el TrueNAS no hi és. El TrueNAS és al CPD i el portàtil hi arriba per la **xarxa Bridge de l'aula**. US3 no té adaptador Bridge: hi arriba a través d'US1, que és la seva passarel·la. Per això, a US1 l'adaptador Bridge (`enp0s10`) ha de tenir IP de l'aula i US1 ha d'emmascarar també per aquesta interfície:
+
+```bash
+# A US1: IP de l'aula per DHCP a la Bridge, sense ruta per defecte (la ruta per defecte continua sent la NAT)
+sudo tee /etc/netplan/61-pr1-bridge.yaml >/dev/null <<'YAML'
+network:
+  version: 2
+  ethernets:
+    enp0s10:
+      dhcp4: true
+      dhcp4-overrides:
+        use-routes: false
+YAML
+sudo chmod 600 /etc/netplan/61-pr1-bridge.yaml
+sudo netplan apply
+ip -br a show enp0s10                       # ha de tenir una IP de la xarxa de l'aula
+sudo iptables -t nat -A POSTROUTING -o enp0s10 -j MASQUERADE
+sudo netfilter-persistent save
+# Si el TrueNAS és en una altra xarxa del CPD, afegeix la ruta cap a ella per la passarel·la de l'aula:
+# sudo ip route add <XARXA_CPD> via <PASSARELLA_AULA> dev enp0s10   (i fes-la persistent a 61-pr1-bridge.yaml amb routes:)
+```
+
+Després, des d'US3, `ping -c2 <IP_TRUENAS>` i `tracepath <IP_TRUENAS>` (el primer salt ha de ser US1). El professorat us donarà la IP del TrueNAS i us dirà si cal la ruta cap al CPD. Aquesta és una dependència **entre entorns** per a l'i.2: si US1 no té IP a la Bridge, US3 no munta el disc.
 
 ### Servidor FOG
 
@@ -141,15 +175,120 @@ El paquet `ipxe` d'Ubuntu porta els carregadors ja compilats. L'esquema diu que 
 
 ### Apache amb els fitxers d'arrencada
 
-A `/var/www/html/` hi van els fitxers que indica l'esquema (`index.html`, `real_boot_script.php.html` i la carpeta del Puppy, que us facilitarà el professorat). Un script iPXE mínim, `/var/www/html/boot.ipxe`, té aquest aspecte (els noms del nucli i de l'initrd depenen de la versió del Puppy):
+L'esquema demana que l'Apache d'US4 tingui `index.html`, `real_boot_script.php.html` i **Puppy 9.5**. **Els has de crear tu.** Tot va a `provision/fitxers/us4/www/`, que `us4.sh` copia a `/var/www/html/` (així el `vagrant destroy` no ho esborra). La cadena és: el DHCP d'US1 dona `boot.ipxe` → aquest fa `chain` a `real_boot_script.php.html` → aquest carrega el nucli i l'initrd de Puppy.
+
+A `us4.sh`, la part de l'Apache és aquesta:
+
+```bash
+apt-get install -y apache2
+cp -r /vagrant/provision/fitxers/us4/www/. /var/www/html/
+systemctl enable --now apache2
+```
+
+**1. `boot.ipxe`**, el primer script (és el que diu el DHCP d'US1):
 
 ```text
 #!ipxe
-dhcp
-kernel http://192.168.6X.14/puppy/vmlinuz
-initrd http://192.168.6X.14/puppy/initrd.gz
-boot
+echo PR1 - UD2 ha arrencat per xarxa des d'US4
+echo Adreca IP: ${net0/ip}   Servidor: ${next-server}
+sleep 5
+chain --autofree http://192.168.6X.14/real_boot_script.php.html || shell
 ```
+
+**2. `real_boot_script.php.html`**, el menú d'arrencada. És un script d'iPXE encara que acabi en `.php.html`: iPXE només mira que la primera línia sigui `#!ipxe`. Sense accents, perquè la consola d'iPXE no els mostra bé:
+
+```text
+#!ipxe
+# PR1 - US4 - Script real d'arrencada per xarxa. El llegeix iPXE, no un navegador.
+# Sense accents: la consola d'iPXE no els mostra be.
+set servidor http://192.168.6X.14
+menu PR1 - Arrencada per xarxa des d'US4
+item puppy   Puppy Linux 9.5 (en memoria)
+item shell   Consola d'iPXE
+item reboot  Reiniciar
+choose --default puppy --timeout 15000 opcio && goto ${opcio}
+
+:puppy
+echo Carregant el nucli i l'initrd de Puppy (uns 400 MB, pot trigar un minut)...
+kernel ${servidor}/puppy/vmlinuz initrd=initrd.gz pfix=ram
+initrd ${servidor}/puppy/initrd.gz
+boot || goto error
+
+:shell
+shell
+
+:reboot
+reboot
+
+:error
+echo No s'ha pogut arrencar Puppy. Revisa /var/www/html/puppy a US4.
+shell
+```
+
+`pfix=ram` diu a Puppy que no busqui cap disc (UD2 no en té). `initrd=initrd.gz` cal quan UD2 arrenca en mode UEFI.
+
+**3. `index.html`**, una pàgina per a persones (UD2 no la llegeix). Serveix per comprovar des d'un navegador d'UD1 que US4 publica els fitxers:
+
+```html
+<!DOCTYPE html>
+<html lang="ca">
+<head><meta charset="utf-8"><title>PR1 · US4 · Arrencada per xarxa</title></head>
+<body>
+<h1>US4 · Servidor d'arrencada per xarxa del PR1</h1>
+<p>Aquesta pàgina és per a persones. UD2 no la llegeix: iPXE carrega directament l'script.</p>
+<ul>
+  <li><a href="boot.ipxe">boot.ipxe</a>: primer script, el que dona el DHCP d'US1.</li>
+  <li><a href="real_boot_script.php.html">real_boot_script.php.html</a>: menú d'arrencada.</li>
+  <li><a href="puppy/">puppy/</a>: nucli (vmlinuz) i initrd de Puppy Linux 9.5.</li>
+</ul>
+<p>TFTP: ipxe.efi (UEFI) i undionly.kpxe (BIOS) a l'arrel de /srv/tftp.</p>
+</body>
+</html>
+```
+
+**4. Puppy 9.5.** Puppy no sap baixar per HTTP els seus fitxers de sistema (`.sfs`), així que els poses **dins de l'initrd** (un initrd «gros», d'uns 400 MB). Baixa la ISO de **FossaPup64 9.5** de [puppylinux.com](https://puppylinux.com/), desa-la a `provision/fitxers/us4/fossapup64-9.5.iso` i fes aquest script, `provision/fitxers/us4/fer-puppy.sh`:
+
+```bash
+#!/usr/bin/env bash
+# US4 · Prepara Puppy Linux 9.5 per arrencar per xarxa.
+# Fa un initrd "gros": hi posa a dins els fitxers .sfs del sistema, perquè Puppy
+# no sap baixar-los per HTTP. Només cal executar-lo UNA vegada.
+set -euo pipefail
+F=/vagrant/provision/fitxers/us4
+ISO=$F/fossapup64-9.5.iso          # canvia el nom si la teva ISO es diu diferent
+DEST=$F/www/puppy
+TMP=$(mktemp -d)
+
+apt-get install -y cpio file
+mkdir -p /mnt/puppy "$DEST"
+mount -o loop,ro "$ISO" /mnt/puppy
+ls -lh /mnt/puppy                  # vmlinuz, initrd.gz i diversos .sfs
+
+cp /mnt/puppy/vmlinuz "$DEST/"
+cd "$TMP"
+if file -L /mnt/puppy/initrd.gz | grep -qi xz; then
+  xzcat /mnt/puppy/initrd.gz | cpio -id
+else
+  zcat /mnt/puppy/initrd.gz | cpio -id
+fi
+cp /mnt/puppy/*.sfs .
+find . | cpio -o -H newc | gzip -1 > "$DEST/initrd.gz"
+
+cd /
+umount /mnt/puppy
+rm -rf "$TMP"
+ls -lh "$DEST"                     # vmlinuz (uns MB) i initrd.gz (uns 400 MB)
+```
+
+Executa'l **una vegada** i torna a provisionar:
+
+```bash
+vagrant ssh us4 -c "sudo bash /vagrant/provision/fitxers/us4/fer-puppy.sh"
+vagrant provision us4
+curl -I http://192.168.6X.14/puppy/initrd.gz     # des d'una altra VM: 200 OK i un Content-Length gran
+```
+
+UD2 necessita com a mínim **2 GB de RAM**, perquè Puppy s'executa sencer en memòria. La demo 7 fa tot això pas a pas.
 
 ### Opcions del DHCP d'US1 per a UD2
 
