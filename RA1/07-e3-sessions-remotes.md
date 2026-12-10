@@ -23,7 +23,7 @@ mstsc /v:ws1.grupX.xxx.yyy
 qwinsta          # a WS1: llista les sessions
 ```
 
-Aquest apartat coincideix amb part de la RA4: **l'evidència compta una sola vegada** i la pots fer servir a totes dues RA.
+Aquest apartat coincideix amb part de la RA4: pots fer servir la mateixa evidència a totes dues RA.
 
 **Errors habituals.** Fer les dues connexions amb el mateix compte (la segona expulsa la primera); fer-les en moments diferents; no mostrar `qwinsta` amb les dues sessions alhora.
 

@@ -36,7 +36,7 @@ New-GPO -Name "GPO_Alumnes" | New-GPLink -Target "OU=Alumnes,DC=grupX,DC=xxx,DC=
 
 `Read-Host -AsSecureString` fa que la contrasenya no quedi escrita enlloc.
 
-**Mínims provisionals** *[PENDENT DE CONFIRMAR]*: UO documentades, un usuari com a mínim per a cada membre del grup, dos grups seguint AGDLP i una GPO vinculada que faci alguna cosa comprovable.
+**Mínims:** UO documentades, un usuari com a mínim per a cada membre del grup, dos grups seguint AGDLP i una GPO vinculada que faci alguna cosa comprovable.
 
 **Errors habituals.** Deixar tots els usuaris al contenidor *Users*; crear la GPO però no vincular-la; no explicar per què has fet cada UO o grup.
 

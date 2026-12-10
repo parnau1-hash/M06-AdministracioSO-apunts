@@ -6,7 +6,7 @@
 
 A d.1 has de mostrar **com ha quedat configurat** el controlador de domini i **justificar** cada decisió. No n'hi ha prou amb una captura de l'assistent: has de llegir cada paràmetre amb una comanda i explicar-lo.
 
-Les dades mínimes que has de recollir *[PENDENT DE CONFIRMAR]* són:
+Les dades mínimes que has de recollir són:
 
 - **Nom DNS del domini** i **nom NetBIOS**.
 - **Nivell funcional** del domini i del bosc. El nivell funcional diu quines funcionalitats estan disponibles i quines versions de Windows Server poden ser DC. Un DC de Windows Server 2025 admet els nivells 2016 i 2025; el 2025 és el més alt. Explica quin has triat i per què.

@@ -43,7 +43,7 @@ Muntes un **domini d'Active Directory** (GrupX.xxx.yyy) a **WS1**, que n'és el 
 | b.1 | UO, un usuari per membre, 2 grups AGDLP, 1 GPO vinculada | `Get-ADGroupMember`, `gpresult /r` |
 | c.1 | Instal·lar AD DS i promoure WS1 | `Get-ADDomainController`, `dcdiag` |
 | d.1 | Taula de configuració del DC justificada | `Get-ADDomain`, `Get-ADForest`, `netdom query fsmo` |
-| d.2 | 7-Zip MSI assignat a WC1 per GPO | `gpresult /h`, programa instal·lat |
+| d.2 | Un programari MSI assignat o publicat per GPO (p. ex. 7-Zip) | `gpresult /h`, programa instal·lat |
 | e.1 | SRV, delegació a US1 i reenviador | `Resolve-DnsName -Type SRV`, `dig` des de 2 nodes |
 | e.3 | 2 sessions RDP simultànies de comptes diferents | `qwinsta` |
 | f.1 | 3 cerques: admins del domini, grups de l'empresa, equips | `Get-ADGroupMember` (SID -512), `Get-ADComputer` |
@@ -51,15 +51,12 @@ Muntes un **domini d'Active Directory** (GrupX.xxx.yyy) a **WS1**, que n'és el 
 | g.2 | Sessió de domini a UD1 | `id usuari@domini`, `/home` creat |
 | h.1 | Unir WC1 i comprovar-ho des del DC i des del client | `Get-ADComputer WC1`, `Test-ComputerSecureChannel` |
 | h.2 | Unir UD1 i comprovar-ho des del DC i des del client | `Get-ADComputer UD1`, `realm list`, `sssctl` |
-| i.1a | Estat del DC comentat | `dcdiag /v` |
-| i.1b | Canvi de nom del DC (o GUI documentat) | `netdom computername /add /makeprimary /remove` |
-| i.1c | Nom alternatiu del DC | `netdom ... /add`, `/enumerate`, `/verify`, `nslookup` |
-| i.1d | Taula de consoles amb ruta absoluta | `where dsa.msc gpmc.msc ...` |
+| i.1 | a.1 estat del DC comentat · a.2 canvi de nom del DC (o GUI documentat) · a.3 nom alternatiu · b taula de consoles amb ruta absoluta | `dcdiag /v`, `netdom computername` (`/add`, `/makeprimary`, `/remove`, `/enumerate`, `/verify`), `nslookup`, `where` |
 | j.1 | Visió de conjunt del servei | Topologia, UO, AGDLP, GPO, DNS, proves, bibliografia |
 
 ## Com es puntua
 
-13 apartats de **0 / 1 / 3** punts i l'i.1 en 4 parts de **0 / 0,25 / 0,75**. Total **42 punts**. **Nota = punts / 42 × 10.** Per tenir el màxim cal que funcioni, que ho provis des d'un client i que ho expliquis.
+14 apartats de **0 / 1 / 3** punts. Total **42 punts**. **Nota = punts / 42 × 10** (ho calcula Moodle). Les files de la rúbrica sense punts són títols de secció. Per tenir el màxim cal que funcioni, que ho provis des d'un client i que ho expliquis.
 
 ## Cinc errors que fan perdre punts
 

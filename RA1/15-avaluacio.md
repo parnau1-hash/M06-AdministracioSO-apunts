@@ -4,7 +4,7 @@
 
 > **Què has de saber:** Escala de puntuació, càlcul de la nota i checklist abans de lliurar.
 
-La rúbrica de la RA1 té 14 apartats. Cadascun es puntua així:
+La rúbrica de la RA1 té 14 apartats que puntuen. Cadascun es puntua així:
 
 | Nivell | Punts | Què vol dir |
 |---|---|---|
@@ -12,17 +12,15 @@ La rúbrica de la RA1 té 14 apartats. Cadascun es puntua així:
 | Incomplet | 1 | Fet però incomplet, falten objectes o no està documentat |
 | No fet | 0 | No fet, molt deficient o no verificable |
 
-L'apartat **i.1** és diferent: té quatre parts (i.1a, i.1b, i.1c i i.1d) que valen **0, 0,25 o 0,75 punts** cadascuna.
+Les files de la rúbrica que no tenen punts (A, B, C...) són **títols de secció**: el que puntua són les files que hi ha a sota (a.1, b.1, c.1...). L'element que a la rúbrica surt com a anul·lat no es fa.
 
-| Apartat | Punts màxims |
+| Apartats | Punts màxims |
 |---|---|
-| a.1 · b.1 · c.1 · d.1 · d.2 · e.1 · e.3 · f.1 · g.1 · g.2 · h.1 · h.2 · j.1 | 13 × 3 = 39 |
-| i.1 (a, b, c, d) | 4 × 0,75 = 3 |
-| **Total** | **42** |
+| a.1 · b.1 · c.1 · d.1 · d.2 · e.1 · e.3 · f.1 · g.1 · g.2 · h.1 · h.2 · i.1 · j.1 | 14 × 3 = **42** |
 
-**Nota de la RA1 = punts obtinguts / 42 × 10.** Totes les RA del PR1 tenen el mateix pes *[PENDENT DE CONFIRMAR]*.
+**Nota de la RA1 = punts obtinguts / 42 × 10.** Ho calcula Moodle: el pes de cada apartat és proporcional als seus punts.
 
-Si un apartat coincideix amb el d'una altra RA (per exemple, les sessions remotes de l'e.3 i la RA4), **l'evidència compta una sola vegada**: la pots fer servir a totes dues.
+Si un apartat coincideix amb el d'una altra RA (per exemple, les sessions remotes de l'e.3 i la RA4), pots fer servir la mateixa evidència a totes dues.
 
 ### Instal·lat ≠ funciona ≠ documentat
 
@@ -37,8 +35,8 @@ Que un rol estigui instal·lat no vol dir que funcioni, i que funcioni no vol di
 - [ ] Captures amb node, hora i peu de figura.
 - [ ] Proves des de més d'un node a e.1, g.1, g.2, h.1 i h.2.
 - [ ] Dues sessions RDP simultànies de comptes diferents (e.3).
-- [ ] 7-Zip instal·lat per GPO a WC1 (d.2).
-- [ ] Les quatre parts d'i.1, amb la taula de consoles i les rutes comprovades.
+- [ ] Programari instal·lat o publicat per GPO i comprovat al client (d.2).
+- [ ] Les quatre parts d'i.1 (a.1, a.2, a.3 i b), amb la taula de consoles i les rutes comprovades.
 - [ ] Capítol de visió de conjunt (j.1).
 - [ ] Cap contrasenya ni dada personal real.
 - [ ] Bibliografia amb títol, organització, URL i data.

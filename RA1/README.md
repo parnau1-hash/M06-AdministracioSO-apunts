@@ -2,7 +2,7 @@
 
 Guia de consulta per a l'alumnat del CFGS ASIX (curs 2026-27). Hi trobaràs, apartat per apartat de la rúbrica, què has de saber, com es fa al projecte i què has de lliurar. **No substitueix la rúbrica oficial ni les indicacions del professorat.**
 
-Versió 1.0 · 09/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA1_Guia_alumnat.pdf`](pdf/PR1_M06_RA1_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
+Versió 1.1 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA1_Guia_alumnat.pdf`](pdf/PR1_M06_RA1_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
 
 ## Índex
 
@@ -29,12 +29,10 @@ Versió 1.0 · 09/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA1_Guia_alumn
 
 Comença per la pàgina de [context](00-infraestructura.md) per situar les màquines i després segueix l'ordre de la rúbrica. Cada pàgina explica els conceptes, té un diagrama quan ajuda, dona les comandes principals amb què es comprova cada cosa i acaba amb **Què has de lliurar**. Substitueix sempre `GrupX.xxx.yyy`, `GRUPX`, `<IP_WS1>` i `<IP_US1>` pels valors del teu grup.
 
-Les marques *[PENDENT DE CONFIRMAR]* indiquen criteris provisionals que el professorat encara pot ajustar.
-
 ## Fonts
 
 - Rúbriques PR1 - M06 (RA1), actualitzades el 09/12/2026.
-- Esquema del projecte PR1 (Rev. 29-10-2026).
+- Esquema del projecte PR1 (Rev. 29-10-2026): és la referència que mana en noms, xarxes i serveis.
 - Teoria Base 0374 (MP06).
 - Documentació oficial de Microsoft Learn (Install-ADDSForest, dcdiag, netdom computername, nivells funcionals, instal·lació de programari per GPO) i de Canonical (SSSD amb Active Directory).
 

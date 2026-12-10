@@ -4,9 +4,9 @@
 
 > **Què has de saber:** dcdiag, canvi de nom i nom alternatiu del DC amb netdom, i les consoles MMC.
 
-L'apartat i.1 té **quatre parts** que es puntuen per separat (0, 0,25 o 0,75 punts cadascuna, 3 punts en total). Per a cada comanda has de posar **l'ordre, la sortida en text i un comentari breu**.
+L'apartat i.1 té **quatre parts**, que a la rúbrica es diuen a.1, a.2, a.3 i b, i es puntua **sencer** amb 0, 1 o 3 punts: 3 si les quatre parts estan fetes, comprovades i comentades; 1 si en falta alguna o estan sense comentar; 0 si no està fet. Per a cada comanda has de posar **l'ordre, la sortida en text i un comentari breu**.
 
-### i.1a · Estat del controlador de domini amb `dcdiag`
+### a.1 · Estat del controlador de domini amb `dcdiag`
 
 `dcdiag` fa una bateria de proves al DC i diu si cadascuna passa o falla. Executa'l amb el detall complet:
 
@@ -17,7 +17,7 @@ dcdiag /test:dns
 
 No l'enganxis sense llegir-lo. Comenta com a mínim aquestes proves: **Connectivity** (el DC respon pel nom i per LDAP/RPC), **Advertising** (s'anuncia com a DC, KDC, catàleg global...), **NetLogons** (permisos de xarxa correctes), **SYSVOL / FrsEvent / DFSREvent** (la carpeta de directives es comparteix i replica bé), **Services** (els serveis necessaris estan en marxa) i **DNS**. Si alguna prova falla, explica per què i si és esperable (per exemple, avisos de replicació amb un sol DC).
 
-### i.1b · Canvi de nom del DC amb `netdom`
+### a.2 · Canvi de nom del DC amb `netdom`
 
 Canviar el nom d'un DC no és com canviar el d'un equip qualsevol, perquè el nom és a l'AD, al DNS i als SPN de Kerberos. La manera segura és en quatre passos:
 
@@ -37,7 +37,7 @@ netdom computername <nou_FQDN> /remove:<antic_FQDN>
 
 Si **ja vas canviar el nom per la interfície gràfica** abans de promoure, n'hi ha prou de documentar-ho (captura i explicació). **Fes una instantània abans de començar.**
 
-### i.1c · Nom alternatiu del DC
+### a.3 · Nom alternatiu del DC
 
 Un **nom alternatiu** fa que el DC respongui també a un altre nom, per exemple `dc.grupX.xxx.yyy`. `netdom` el registra al DNS i als SPN.
 
@@ -48,9 +48,9 @@ netdom computername ws1.grupX.xxx.yyy /verify
 nslookup dc.grupX.xxx.yyy        (des de WC1)
 ```
 
-Les tres comprovacions (`/enumerate`, `/verify` i `nslookup`) són necessàries per tenir els 0,75 punts.
+Fes les tres comprovacions (`/enumerate`, `/verify` i `nslookup`): demostren que el nom funciona de debò.
 
-### i.1d · Taula de consoles d'administració
+### b · Taula de consoles d'administració
 
 Fes una taula amb **totes les consoles que has fet servir** a la RA1, amb el títol de la finestra, la **ruta absoluta** del fitxer i un resum de la utilitat. Comprova cada ruta amb `where`:
 
@@ -69,10 +69,10 @@ where dsa.msc gpmc.msc dnsmgmt.msc dhcpmgmt.msc dssite.msc domain.msc adsiedit.m
 
 ## Què has de lliurar
 
-- **i.1a**: la sortida de `dcdiag /v` (a l'annex) i el comentari de les proves principals al cos.
-- **i.1b**: el canvi de nom amb `netdom` (les quatre ordres i la comprovació) o el canvi per GUI documentat.
-- **i.1c**: l'àlies afegit i les sortides de `/enumerate`, `/verify` i `nslookup`.
-- **i.1d**: la taula de consoles completa, amb les rutes comprovades.
+- **a.1**: la sortida de `dcdiag /v` (a l'annex) i el comentari de les proves principals al cos.
+- **a.2**: el canvi de nom amb `netdom` (les quatre ordres i la comprovació) o el canvi per GUI documentat.
+- **a.3**: l'àlies afegit i les sortides de `/enumerate`, `/verify` i `nslookup`.
+- **b**: la taula de consoles completa, amb les rutes comprovades.
 
 ---
 [← Anterior: h.2](12-h2-client-linux.md) · [Inici](README.md) · [Següent: j.1 →](14-j1-documentacio.md)

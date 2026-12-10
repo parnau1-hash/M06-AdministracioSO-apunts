@@ -9,7 +9,7 @@ Les GPO també serveixen per **instal·lar programari** als equips o als usuaris
 - **Assignar**: el programa s'instal·la sol. Si l'assignes a un **equip**, s'instal·la en arrencar l'equip, abans que ningú hi entri.
 - **Publicar**: el programa queda disponible perquè l'usuari l'instal·li des de *Programes i característiques*. Només es pot publicar a **usuaris**, no a equips.
 
-Al PR1 la proposta *[PENDENT DE CONFIRMAR]* és **assignar el 7-Zip (MSI x64) a l'equip WC1**. Publicar-lo a usuaris és opcional.
+Al PR1 pots distribuir **qualsevol programari** que tingui paquet MSI, **assignat o publicat**. A l'exemple d'aquesta pàgina s'assigna el 7-Zip (MSI x64) a l'equip WC1.
 
 ```mermaid
 sequenceDiagram
