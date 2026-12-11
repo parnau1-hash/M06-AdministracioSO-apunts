@@ -1,8 +1,8 @@
 # M06 · PR1 · RA1 — Administració del servei de directori
 
-Guia de consulta per a l'alumnat del CFGS ASIX (curs 2026-27). Hi trobaràs, apartat per apartat de la rúbrica, què has de saber, com es fa al projecte i què has de lliurar. **No substitueix la rúbrica oficial ni les indicacions del professorat.**
+Guia de consulta del CFGS ASIX (curs 2026-27). Hi trobaràs, apartat per apartat de la rúbrica, què has de saber, com es fa al projecte i què has de lliurar. **No substitueix la rúbrica oficial ni les indicacions del professorat.**
 
-Versió 1.1 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA1_Guia_alumnat.pdf`](pdf/PR1_M06_RA1_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
+Versió 1.2 · 11/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA1_Guia_alumnat.pdf`](pdf/PR1_M06_RA1_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
 
 ## Índex
 
@@ -23,7 +23,7 @@ Versió 1.1 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA1_Guia_alumn
 | [h.2 · Integrar el client Linux al domini](12-h2-client-linux.md) | Unió d'UD1, keytab i comprovacions des dels dos costats |
 | [i.1 · Eines gràfiques i comandes d'administració](13-i1-eines-comandes.md) | dcdiag, canvi de nom i nom alternatiu del DC amb netdom, i les consoles MMC |
 | [j.1 · Documentar l'estructura i la implantació](14-j1-documentacio.md) | La visió de conjunt del servei: topologia, UO, AGDLP, GPO, DNS, proves i bibliografia |
-| [Avaluació · Com s'avalua la RA1](15-avaluacio.md) | Escala de puntuació, càlcul de la nota i checklist abans de lliurar |
+| [Abans de lliurar · Repàs final de la RA1](15-abans-de-lliurar.md) | Què vol dir que un apartat està acabat i què has de revisar abans de lliurar |
 
 ## Com fer servir aquesta guia
 

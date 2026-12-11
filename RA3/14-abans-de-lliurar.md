@@ -1,35 +1,28 @@
 [← Anterior: I.5](13-I5-us4.md) · [Inici](README.md) · Següent →
 
-# Avaluació · Com s'avalua la RA3
+# Abans de lliurar · Repàs final de la RA3
 
-> **Què has de saber:** Quants punts té cada apartat, què es considera fet i com has de presentar les evidències.
+> **Què has de saber:** Què vol dir que un apartat està acabat, com has de presentar les evidències i què has de revisar abans de lliurar.
 
-## Puntuació
+## Els apartats
 
-Cada apartat val **0, 1 o 3 punts**. Les lletres B, D, G, H i I són **títols de secció** (no puntuen soles). La RA3 té **11 apartats: 33 punts**. Moodle converteix els punts en una nota sobre 10.
-
-| Apartat | Què es valora | Punts |
-|---|---|---|
-| b.1 | Apagada automàtica del Proxmox programada amb ordres | 0 / 1 / 3 |
-| b.2 | Comprovació prèvia de l'apagada | 0 / 1 / 3 |
-| d.1 | Configuració de les VM amb Vagrant | 0 / 1 / 3 |
-| d.2 | Còpies periòdiques del programari instal·lat | 0 / 1 / 3 |
-| g.1 | Còpia periòdica de les VM del CPD amb l'eina gràfica de Proxmox | 0 / 1 / 3 |
-| h.1 | Manual de creació i ús de les còpies automàtiques | 0 / 1 / 3 |
-| I.1 | Vagrantfile general: 4 màquines, 4 xarxes i br0 | 0 / 1 / 3 |
-| I.2 | US1: DHCP, DNS primari + delegació, Ansible, Apache2, Webalizer, gateway | 0 / 1 / 3 |
-| I.3 | US2: DNS secundari, Ansible, NGINX | 0 / 1 / 3 |
-| I.4 | US3: Ansible, FOG i requisits | 0 / 1 / 3 |
-| I.5 | US4: Ansible, iPXE, Apache2, TFTPD-HPA | 0 / 1 / 3 |
-| | **Total** | **33** |
-
-| Nivell | Què vol dir a la RA3 |
+| Apartat | Què demana |
 |---|---|
-| **3 · Prou correcte** | La tasca **s'ha executat sola** (o la màquina **s'ha desplegat sola des de zero**), el resultat està comprovat (des d'un client, o amb una restauració) i està documentat |
-| **1 · Poc treballat / documentació deficient** | Està programat o instal·lat però sense prova d'execució, amb passos manuals, incomplet o mal documentat |
-| **0 · No fet / molt deficient** | No hi és o no es pot verificar |
+| b.1 | Apagada automàtica del Proxmox programada amb ordres |
+| b.2 | Comprovació prèvia de l'apagada |
+| d.1 | Configuració de les VM amb Vagrant |
+| d.2 | Còpies periòdiques del programari instal·lat |
+| g.1 | Còpia periòdica de les VM del CPD amb l'eina gràfica de Proxmox |
+| h.1 | Manual de creació i ús de les còpies automàtiques |
+| I.1 | Vagrantfile general: 4 màquines, 4 xarxes i br0 |
+| I.2 | US1: DHCP, DNS primari + delegació, Ansible, Apache2, Webalizer, gateway |
+| I.3 | US2: DNS secundari, Ansible, NGINX |
+| I.4 | US3: Ansible, FOG i requisits |
+| I.5 | US4: Ansible, iPXE, Apache2, TFTPD-HPA |
 
-## Errors que costen punts
+Un apartat està acabat quan la tasca **s'ha executat sola** (o la màquina **s'ha desplegat sola des de zero**), el resultat està comprovat (des d'un client, o amb una restauració) i està documentat. Programat o instal·lat però sense prova d'execució, amb passos manuals o mal documentat no n'hi ha prou.
+
+## Errors habituals
 
 - Presentar com a automàtica una tasca que has executat a mà (cal el registre de l'execució programada, amb data i hora).
 - Una apagada amb `poweroff -f` o que talla les VM.

@@ -1,30 +1,16 @@
 [← Anterior: j.1](14-j1-documentacio.md) · [Inici](README.md) · Següent →
 
-# Avaluació · Com s'avalua la RA1
+# Abans de lliurar · Repàs final de la RA1
 
-> **Què has de saber:** Escala de puntuació, càlcul de la nota i checklist abans de lliurar.
+> **Què has de saber:** Què vol dir que un apartat està acabat i què has de revisar abans de lliurar.
 
-La rúbrica de la RA1 té 14 apartats que puntuen. Cadascun es puntua així:
-
-| Nivell | Punts | Què vol dir |
-|---|---|---|
-| Prou correcte | 3 | Funciona per a un client, aguanta un reinici i està documentat |
-| Incomplet | 1 | Fet però incomplet, falten objectes o no està documentat |
-| No fet | 0 | No fet, molt deficient o no verificable |
-
-Les files de la rúbrica que no tenen punts (A, B, C...) són **títols de secció**: el que puntua són les files que hi ha a sota (a.1, b.1, c.1...). L'element que a la rúbrica surt com a anul·lat no es fa.
-
-| Apartats | Punts màxims |
-|---|---|
-| a.1 · b.1 · c.1 · d.1 · d.2 · e.1 · e.3 · f.1 · g.1 · g.2 · h.1 · h.2 · i.1 · j.1 | 14 × 3 = **42** |
-
-**Nota de la RA1 = punts obtinguts / 42 × 10.** Ho calcula Moodle: el pes de cada apartat és proporcional als seus punts.
+La RA1 té 14 apartats: a.1 · b.1 · c.1 · d.1 · d.2 · e.1 · e.3 · f.1 · g.1 · g.2 · h.1 · h.2 · i.1 · j.1. L'element que a la rúbrica surt com a anul·lat no es fa.
 
 Si un apartat coincideix amb el d'una altra RA (per exemple, les sessions remotes de l'e.3 i la RA4), pots fer servir la mateixa evidència a totes dues.
 
 ### Instal·lat ≠ funciona ≠ documentat
 
-Que un rol estigui instal·lat no vol dir que funcioni, i que funcioni no vol dir que estigui justificat. Per tenir 3 punts cal les tres coses: **fet, provat des d'un client i explicat**.
+Que un rol estigui instal·lat no vol dir que funcioni, i que funcioni no vol dir que estigui justificat. Un apartat està acabat quan té les tres coses: **fet, provat des d'un client i explicat**.
 
 ### Checklist abans de lliurar
 

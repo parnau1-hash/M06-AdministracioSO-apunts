@@ -1,18 +1,12 @@
 [← Anterior: i.1](16-i1-documentacio.md) · [Inici](README.md) · Següent →
 
-# Avaluació · Com s'avalua la RA4 i llista de comprovació final
+# Abans de lliurar · Repàs final de la RA4 i llista de comprovació
 
-> **Què has de saber:** Quants punts val cada apartat, quines evidències serveixen per a més d'un apartat i què has de revisar abans de lliurar.
+> **Què has de saber:** Què vol dir que un apartat està acabat, quines evidències serveixen per a més d'un apartat i què has de revisar abans de lliurar.
 
-## Puntuació
+## Quan un apartat està acabat
 
-La RA4 té **15 apartats**. Catorze valen **0 / 1 / 3** punts i el **b.1** val **0 / 1**. Total: **43 punts**. Moodle converteix els punts en la nota de la RA sobre 10.
-
-| Nivell | Vol dir |
-|---|---|
-| **3 · Prou correcte** | Funciona des d'un altre equip, amb el compte previst, pel canal xifrat, i està documentat amb proves |
-| **1 · Poc treballat** | Fet, però incomplet o sense proves (instal·lat sense provar, una sola màquina, matriu teòrica...) |
-| **0 · No fet** | No fet, molt deficient o no verificable |
+La RA4 té **15 apartats**. Un apartat està acabat quan **funciona des d'un altre equip, amb el compte previst, pel canal xifrat, i està documentat amb proves**. Instal·lat sense provar, provat en una sola màquina o una matriu només teòrica no n'hi ha prou.
 
 ## Una evidència, diversos apartats
 

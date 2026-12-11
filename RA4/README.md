@@ -1,8 +1,8 @@
 # M06 · PR1 · RA4 — Administració remota del sistema operatiu en xarxa
 
-Guia de consulta per a l'alumnat del CFGS ASIX (curs 2026-27). La RA4 avalua que sàpigues **administrar a distància** cada sistema del PR1 (US1–US4, WS1, WC1, UD1, el Proxmox del CPD, el TrueNAS, AWS) amb el mètode adequat (SSH amb claus, túnels, Escriptori remot, PowerShell Remoting, RSAT i consoles web), amb **comptes nominals** i per **canals xifrats**, i que ho documentis. **No substitueix la rúbrica oficial ni les indicacions del professorat.**
+Guia de consulta del CFGS ASIX (curs 2026-27). La RA4 avalua que sàpigues **administrar a distància** cada sistema del PR1 (US1–US4, WS1, WC1, UD1, el Proxmox del CPD, el TrueNAS, AWS) amb el mètode adequat (SSH amb claus, túnels, Escriptori remot, PowerShell Remoting, RSAT i consoles web), amb **comptes nominals** i per **canals xifrats**, i que ho documentis. **No substitueix la rúbrica oficial ni les indicacions del professorat.**
 
-Versió 1.0 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA4_Guia_alumnat.pdf`](pdf/PR1_M06_RA4_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
+Versió 1.1 · 11/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA4_Guia_alumnat.pdf`](pdf/PR1_M06_RA4_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
 
 ## Índex
 
@@ -25,7 +25,7 @@ Versió 1.0 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA4_Guia_alumn
 | [g.1 · Proves d'accés i administració entre sistemes heterogenis](14-g1-proves-heterogenies.md) | Fer la matriu origen × destí dels tipus de sistemes (propietari, lliure, servidor, escriptori, mòbil), amb proves reals i l'alternativa heterogènia de les proves homogènies |
 | [h.1 · Xifratge de la informació transferida](15-h1-xifratge.md) | Dir quins fluxos del projecte van xifrats i amb quin mecanisme, quins no, i per què no s'ha de transferir informació sense xifrar |
 | [i.1 · Documentar els processos i serveis administrats a distància](16-i1-documentacio.md) | Fer la taula de què s'administra remotament a cada sistema (servei o procés, mètode, compte, procediment i prova) i els procediments dels accessos principals |
-| [Avaluació · Com s'avalua la RA4 i llista de comprovació final](17-avaluacio.md) | Quants punts val cada apartat, quines evidències serveixen per a més d'un apartat i què has de revisar abans de lliurar |
+| [Abans de lliurar · Repàs final de la RA4 i llista de comprovació](17-abans-de-lliurar.md) | Què vol dir que un apartat està acabat, quines evidències serveixen per a més d'un apartat i què has de revisar abans de lliurar |
 
 ## Com fer servir aquesta guia
 

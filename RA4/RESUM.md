@@ -15,7 +15,7 @@ La RA4 és **administrar cada sistema del PR1 sense ser-hi davant**: US1–US4 p
 | a.1 | Taula de tots els mètodes d'accés remot amb la 1a. pàgina instal·lat / configurat / emprat | Pàgines revisades amb la memòria acabada |
 | a.2 | Túnel SSH: la web de Proxmox (8006) a `https://127.0.0.1:4444` | `ssh -N -L 4444:<IP_PROXMOX>:8006 usuari@us1` · `ss -tlnp` · navegador |
 | a.3 | La teva clau pública desplegada amb **Ansible** a US1–US4 | `for ip in 11 12 13 14; do ssh -o BatchMode=yes ...; done` · playbook amb `changed=0` |
-| b.1 | Classificar **tots** els serveis de xarxa: orientats a sessió o no (0 / 1 punt) | Taula amb justificació per fila |
+| b.1 | Classificar **tots** els serveis de xarxa: orientats a sessió o no | Taula amb justificació per fila |
 | c.1 | Una eina remota **pròpia** de cada SO (OpenSSH, RDP/PowerShell, web de Proxmox...) | Prova des d'un altre equip |
 | d.1 | Serveis d'accés instal·lats, habilitats, amb port obert i configurats | `systemctl status ssh` · `sshd -T` · `Get-Service TermService, sshd, WinRM` |
 | d.2 | RSAT a WC1 amb PowerShell i una acció feta a WS1 | `Get-WindowsCapability Rsat*` · `dsa.msc` → `Get-ADUser` a WS1 |

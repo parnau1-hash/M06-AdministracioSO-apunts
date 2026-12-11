@@ -63,15 +63,9 @@ flowchart LR
 
 **Versions.** L'esquema demana *Ubuntu Server* i *Ubuntu Desktop* sense fixar la versió. Als exemples fem servir la 22.04, però pots fer servir una LTS més nova.
 
-### Com s'avalua la RA2
+### Els apartats de la RA2
 
-La rúbrica de la RA2 té **14 apartats ordinaris** (d.1–d.5, e.1, g.1–g.6, i.1, i.2) i **5 apartats Extra** (instal·lació de sistemes operatius). Cada apartat val **0, 1 o 3 punts**. Les files de la rúbrica sense punts (D, E, G, I, Extra) són títols de secció. Tens els detalls a la pàgina [Avaluació](19-avaluacio.md).
-
-| Nivell | Què vol dir |
-|---|---|
-| 3 punts | Funciona per a un client, aguanta un reinici i està documentat |
-| 1 punt | Poc treballat o documentació deficient |
-| 0 punts | No fet, molt deficient o no verificable |
+La RA2 té **14 apartats ordinaris** (d.1–d.5, e.1, g.1–g.6, i.1, i.2) i **5 apartats Extra** (instal·lació de sistemes operatius). Un apartat està ben fet quan **funciona per a un client, aguanta un reinici i està documentat**. Abans de lliurar, repassa la llista de la pàgina [Abans de lliurar](19-abans-de-lliurar.md).
 
 ## Què has de lliurar
 

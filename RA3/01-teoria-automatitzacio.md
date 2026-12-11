@@ -146,7 +146,7 @@ Un atacant que pot escriure en un guió que root executa cada nit té el sistema
 
 | Eina | On | Al PR1 |
 |---|---|---|
-| Interfície web de Proxmox → *Centre de dades → Còpia de seguretat* | Navegador | **g.1** (és l'eina gràfica que avalua la rúbrica) |
+| Interfície web de Proxmox → *Centre de dades → Còpia de seguretat* | Navegador | **g.1** (és l'eina gràfica que demana la rúbrica) |
 | Programador de tasques | Windows Server / Windows 11 | Alternativa a WS1 (opcional) |
 | Cockpit (`cockpit` i el seu mòdul de serveis) | Navegador, port 9090 | Veure i engegar timers d'Ubuntu (opcional) |
 

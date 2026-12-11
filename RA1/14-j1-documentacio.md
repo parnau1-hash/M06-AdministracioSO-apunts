@@ -1,4 +1,4 @@
-[← Anterior: i.1](13-i1-eines-comandes.md) · [Inici](README.md) · [Següent: Avaluació →](15-avaluacio.md)
+[← Anterior: i.1](13-i1-eines-comandes.md) · [Inici](README.md) · [Següent: Abans de lliurar →](15-abans-de-lliurar.md)
 
 # j.1 · Documentar l'estructura i la implantació
 
@@ -42,4 +42,4 @@ flowchart TD
 - La memòria completa de la RA1 en un PDF únic amb índex.
 
 ---
-[← Anterior: i.1](13-i1-eines-comandes.md) · [Inici](README.md) · [Següent: Avaluació →](15-avaluacio.md)
+[← Anterior: i.1](13-i1-eines-comandes.md) · [Inici](README.md) · [Següent: Abans de lliurar →](15-abans-de-lliurar.md)

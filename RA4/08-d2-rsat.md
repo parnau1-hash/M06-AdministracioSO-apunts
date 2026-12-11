@@ -32,7 +32,7 @@ Get-WindowsCapability -Online -Name "Rsat*" | Where-Object State -eq Installed |
 
 Copia els noms exactes de la primera ordre: poden variar lleugerament entre versions de Windows.
 
-## Comprovar que funciona (la part que puntua)
+## Comprovar que funciona (la part important)
 
 Una consola instal·lada no demostra res: has de **fer una acció a WS1 des de WC1** i veure-la al servidor.
 

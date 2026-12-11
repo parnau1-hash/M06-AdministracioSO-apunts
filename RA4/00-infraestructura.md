@@ -6,7 +6,7 @@
 
 La RA4 avalua que sàpigues **administrar cada sistema del projecte sense ser-hi davant**, amb el mètode adequat, amb un **compte nominal** (cadascú el seu) i per un **canal xifrat**. No és una RA de «muntar coses noves»: gairebé tot el que administraràs ja ho has construït a la RA1 (WS1, WC1, UD1), a la RA2 i la RA3 (US1–US4 amb Vagrant i Ansible, el CPD Proxmox, AWS) i a la RA6 (TrueNAS). Aquí es demana que hi **arribis de manera segura** i que ho **documentis**.
 
-La regla de tota la RA: **instal·lat ≠ accessible ≠ segur ≠ documentat**. Un accés remot val 3 punts quan el servei està instal·lat i engegat, l'has fet servir **des d'un altre equip**, amb el **compte previst** i amb el mínim de permisos, pel canal **xifrat**, i està a la memòria.
+La regla de tota la RA: **instal·lat ≠ accessible ≠ segur ≠ documentat**. Un accés remot està ben fet quan el servei està instal·lat i engegat, l'has fet servir **des d'un altre equip**, amb el **compte previst** i amb el mínim de permisos, pel canal **xifrat**, i està a la memòria.
 
 ## Qui administra què i com
 

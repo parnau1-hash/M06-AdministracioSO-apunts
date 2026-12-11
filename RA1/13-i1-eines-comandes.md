@@ -4,7 +4,7 @@
 
 > **Què has de saber:** dcdiag, canvi de nom i nom alternatiu del DC amb netdom, i les consoles MMC.
 
-L'apartat i.1 té **quatre parts**, que a la rúbrica es diuen a.1, a.2, a.3 i b, i es puntua **sencer** amb 0, 1 o 3 punts: 3 si les quatre parts estan fetes, comprovades i comentades; 1 si en falta alguna o estan sense comentar; 0 si no està fet. Per a cada comanda has de posar **l'ordre, la sortida en text i un comentari breu**.
+L'apartat i.1 té **quatre parts**, que a la rúbrica es diuen a.1, a.2, a.3 i b, i va **sencer**: cal que les quatre parts estiguin fetes, comprovades i comentades. Per a cada comanda has de posar **l'ordre, la sortida en text i un comentari breu**.
 
 ### a.1 · Estat del controlador de domini amb `dcdiag`
 

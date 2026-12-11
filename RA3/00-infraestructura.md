@@ -9,7 +9,7 @@ La RA3 avalua que sàpigues fer que el sistema **treballi sol**. Té dues parts:
 1. **Planificació de tasques** (apartats b, d.2, g i h): el CPD Proxmox té programada l'apagada en acabar la jornada (b.1, simulada aquest curs), ho has comprovat abans de confiar-hi (b.2), les màquines fan còpies de seguretat periòdiques (d.2 i g.1) i hi ha un manual que explica com es creen i com es restauren (h.1).
 2. **Desplegament automàtic** (apartats d.1 i I): el **Vagrantfile** crea les quatre màquines US1–US4 amb les quatre xarxes de l'esquema i el pont **br0**, i els serveis s'hi instal·len sols, amb provisió i amb **Ansible** (controlador a US1, clients a US2–US4).
 
-La regla que ho resumeix tot: **programat ≠ executat ≠ verificat ≠ documentat**. Una tasca val 3 punts quan existeix, s'ha executat sola a l'hora prevista, has comprovat el resultat (i, si és una còpia, l'has restaurada) i està explicada.
+La regla que ho resumeix tot: **programat ≠ executat ≠ verificat ≠ documentat**. Una tasca està ben feta quan existeix, s'ha executat sola a l'hora prevista, has comprovat el resultat (i, si és una còpia, l'has restaurada) i està explicada.
 
 ## Què s'automatitza i on
 

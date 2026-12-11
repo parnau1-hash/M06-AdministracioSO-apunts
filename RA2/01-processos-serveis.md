@@ -89,7 +89,7 @@ journalctl -u named -b --no-pager # registre del servei des de l'última arrenca
 systemctl list-dependencies named # de què depèn
 ```
 
-**Engegat no és el mateix que habilitat.** `start` l'engega ara; `enable` fa que s'engegui sol quan arrenca la màquina. Si només fas `start`, després d'un reinici el servei no hi serà. Per tenir 3 punts, cal demostrar que el servei **torna sol després de reiniciar**.
+**Engegat no és el mateix que habilitat.** `start` l'engega ara; `enable` fa que s'engegui sol quan arrenca la màquina. Si només fas `start`, després d'un reinici el servei no hi serà. Per donar-lo per bo, cal demostrar que el servei **torna sol després de reiniciar**.
 
 A Windows, el mateix es fa amb `services.msc` o PowerShell: `Get-Service`, `Start-Service`, `Set-Service -StartupType Automatic`, i els tipus d'inici són *Automàtic*, *Automàtic (inici retardat)*, *Manual* i *Deshabilitat*.
 

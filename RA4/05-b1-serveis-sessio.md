@@ -4,7 +4,7 @@
 
 > **Què has de saber:** Classificar tots els serveis de xarxa del projecte segons si mantenen una sessió amb estat o funcionen per petició-resposta, i justificar-ho.
 
-**Què demana la rúbrica:** *classifica els diferents serveis de xarxa emprats en el projecte, especificant si són orientats a sessió o no.* Aquest apartat val **0 o 1 punt** (fet o no fet).
+**Què demana la rúbrica:** *classifica els diferents serveis de xarxa emprats en el projecte, especificant si són orientats a sessió o no.*
 
 ## El criteri
 

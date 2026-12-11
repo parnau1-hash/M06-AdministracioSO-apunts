@@ -54,11 +54,11 @@ Muntes un **domini d'Active Directory** (GrupX.xxx.yyy) a **WS1**, que n'és el 
 | i.1 | a.1 estat del DC comentat · a.2 canvi de nom del DC (o GUI documentat) · a.3 nom alternatiu · b taula de consoles amb ruta absoluta | `dcdiag /v`, `netdom computername` (`/add`, `/makeprimary`, `/remove`, `/enumerate`, `/verify`), `nslookup`, `where` |
 | j.1 | Visió de conjunt del servei | Topologia, UO, AGDLP, GPO, DNS, proves, bibliografia |
 
-## Com es puntua
+## Quan un apartat està ben fet
 
-14 apartats de **0 / 1 / 3** punts. Total **42 punts**. **Nota = punts / 42 × 10** (ho calcula Moodle). Les files de la rúbrica sense punts són títols de secció. Per tenir el màxim cal que funcioni, que ho provis des d'un client i que ho expliquis.
+Quan funciona, l'has provat des d'un client i ho has explicat a la memòria.
 
-## Cinc errors que fan perdre punts
+## Cinc errors habituals
 
 1. Clients amb un DNS que no és WS1: no troben el domini.
 2. Hora desfasada més de 5 minuts: Kerberos falla i UD1 no s'uneix.

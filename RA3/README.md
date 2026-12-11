@@ -1,8 +1,8 @@
 # M06 · PR1 · RA3 — Automatització de tasques del sistema
 
-Guia de consulta per a l'alumnat del CFGS ASIX (curs 2026-27). La RA3 té dues parts: **planificar tasques** (apagada automàtica del Proxmox, còpies de seguretat periòdiques i el manual de les còpies) i **desplegar automàticament** la infraestructura de serveis de xarxa amb **Vagrant i Ansible** (US1–US4, les quatre xarxes i el pont br0). **No substitueix la rúbrica oficial ni les indicacions del professorat.**
+Guia de consulta del CFGS ASIX (curs 2026-27). La RA3 té dues parts: **planificar tasques** (apagada automàtica del Proxmox, còpies de seguretat periòdiques i el manual de les còpies) i **desplegar automàticament** la infraestructura de serveis de xarxa amb **Vagrant i Ansible** (US1–US4, les quatre xarxes i el pont br0). **No substitueix la rúbrica oficial ni les indicacions del professorat.**
 
-Versió 1.1 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA3_Guia_alumnat.pdf`](pdf/PR1_M06_RA3_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
+Versió 1.2 · 11/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA3_Guia_alumnat.pdf`](pdf/PR1_M06_RA3_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
 
 ## Índex
 
@@ -22,7 +22,7 @@ Versió 1.1 · 10/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA3_Guia_alumn
 | [I.3 · US2 desplegada sola: DNS secundari, client Ansible i NGINX](11-I3-us2.md) | Desplegar amb Ansible el DNS secundari i el proxy invers d'US2 i demostrar la transferència de zona |
 | [I.4 · US3 desplegada sola: FOG Project i els seus requisits](12-I4-us3.md) | Desplegar amb Ansible Git, Apache2, MariaDB i PHP i instal·lar FOG sense preguntes, sense que faci de DHCP |
 | [I.5 · US4 desplegada sola: iPXE, Apache2 i TFTPD-HPA](13-I5-us4.md) | Desplegar amb Ansible el servidor d'arrencada per xarxa d'UD2 (TFTP + HTTP) i demostrar que UD2 arrenca |
-| [Avaluació · Com s'avalua la RA3](14-avaluacio.md) | Quants punts té cada apartat, què es considera fet i com has de presentar les evidències |
+| [Abans de lliurar · Repàs final de la RA3](14-abans-de-lliurar.md) | Què vol dir que un apartat està acabat, com has de presentar les evidències i què has de revisar abans de lliurar |
 
 ## Com fer servir aquesta guia
 

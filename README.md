@@ -1,8 +1,8 @@
-# M06 · Administració de sistemes operatius — Apunts de l'alumnat
+# M06 · Administració de sistemes operatius — Apunts
 
 CFGS ASIX · Curs 2026-27 · Projecte PR1
 
-Guies de consulta per a l'alumnat, una carpeta per resultat d'aprenentatge (RA). Cada RA té una mini wiki (una pàgina per apartat de la rúbrica), un resum i la versió en PDF.
+Guies de consulta, una carpeta per resultat d'aprenentatge (RA). Cada RA té una mini wiki (una pàgina per apartat de la rúbrica), un resum i la versió en PDF.
 
 | RA | Tema | Wiki | Resum | PDF |
 |---|---|---|---|---|

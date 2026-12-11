@@ -1,4 +1,4 @@
-[← Anterior: h.1](15-h1-xifratge.md) · [Inici](README.md) · [Següent: Avaluació →](17-avaluacio.md)
+[← Anterior: h.1](15-h1-xifratge.md) · [Inici](README.md) · [Següent: Abans de lliurar →](17-abans-de-lliurar.md)
 
 # i.1 · Documentar els processos i serveis administrats a distància
 
@@ -45,4 +45,4 @@ Per als **tres o quatre accessos més importants**, un procediment curt que un c
 - Els procediments (P1, P2...) dels accessos principals, provats.
 
 ---
-[← Anterior: h.1](15-h1-xifratge.md) · [Inici](README.md) · [Següent: Avaluació →](17-avaluacio.md)
+[← Anterior: h.1](15-h1-xifratge.md) · [Inici](README.md) · [Següent: Abans de lliurar →](17-abans-de-lliurar.md)

@@ -28,15 +28,9 @@ flowchart LR
 
 **Noms.** Substitueix sempre `X`, `xxx` i `yyy` pels valors del teu grup. Els exemples de la teoria fan servir `asix.local`, però al projecte has de fer servir el domini de tercer nivell del PR1.
 
-### Com s'avalua la RA1
+### Quan un apartat està ben fet
 
-La RA1 té 14 apartats que puntuen a la rúbrica, i cadascun val 0, 1 o 3 punts. En total són **42 punts**, i Moodle converteix els punts en una nota sobre 10 (*punts / 42 × 10*). Les files de la rúbrica sense punts són títols de secció: el que puntua són les files que hi ha a sota. Els detalls són a la pàgina [Avaluació](15-avaluacio.md).
-
-| Nivell | Què vol dir |
-|---|---|
-| 3 punts | Funciona per a un client, aguanta un reinici i està documentat |
-| 1 punt | Fet però incomplet o sense evidències |
-| 0 punts | No fet o no verificable |
+Un apartat està ben fet quan **funciona per a un client, aguanta un reinici i està documentat**. Fet però incomplet o sense evidències no n'hi ha prou. Abans de lliurar, repassa la llista de la pàgina [Abans de lliurar](15-abans-de-lliurar.md).
 
 ## Què has de lliurar
 

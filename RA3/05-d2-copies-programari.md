@@ -181,7 +181,7 @@ sudo apt-get update && sudo apt-get -y dselect-upgrade
 
 ## I el WS1?
 
-El WS1 **queda fora** de d.2: l'apartat només demana el programari i la configuració d'US1–US4. El Programador de tasques de Windows es treballa a la pàgina de teoria (i a la demo 2), però no puntua aquí.
+El WS1 **queda fora** de d.2: l'apartat només demana el programari i la configuració d'US1–US4. El Programador de tasques de Windows es treballa a la pàgina de teoria (i a la demo 2), però no forma part d'aquest apartat.
 
 ## Errors típics
 

@@ -68,14 +68,14 @@ Tots els serveis s'han d'instal·lar **des del Vagrantfile** (provisió), no a m
 | i.2 | Mapa i matriu de dependències + fallada controlada | Aturar un servei i observar l'efecte en una altra màquina |
 | Extra | Cinc instal·lacions documentades amb decisions i versió | `lsb_release -a` · `pveversion` · `winver` |
 
-## Com es puntua
+## Quan un apartat està ben fet
 
-14 apartats ordinaris de **0 / 1 / 3** punts (**42 punts**) i 5 apartats **Extra** (15 punts). Moodle converteix els punts en nota sobre 10; els Extra compten dins del total, és a dir, la nota és sobre **57 punts**. Les files de la rúbrica sense punts són títols de secció. Per tenir el màxim cal que el servei **arrenqui sol**, que ho **provis des d'un client** i que ho **expliquis**.
+14 apartats ordinaris i 5 apartats **Extra**. Un apartat està ben fet quan el servei **arrenqui sol**, que ho **provis des d'un client** i que ho **expliquis**.
 
-## Cinc errors que fan perdre punts
+## Cinc errors habituals
 
 1. Fer `start` sense `enable`: després de reiniciar, el servei no hi és.
-2. Instal·lar els serveis de Vagrant a mà dins de la VM (no compten per al d.2).
+2. Instal·lar els serveis de Vagrant a mà dins de la VM (no serveixen per al d.2).
 3. Provar-ho tot amb `localhost` o des del mateix servidor.
 4. Editar una provisió i fer `vagrant up` (no s'executa: cal `vagrant provision`).
 5. «S'ha apagat bé» sense cap registre (e.1) ni IPMI (g.6).

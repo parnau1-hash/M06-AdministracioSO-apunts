@@ -1,4 +1,4 @@
-[← Anterior: i.2](17-i2-dependencies.md) · [Inici](README.md) · [Següent: Avaluació →](19-avaluacio.md)
+[← Anterior: i.2](17-i2-dependencies.md) · [Inici](README.md) · [Següent: Abans de lliurar →](19-abans-de-lliurar.md)
 
 # Extra · Documentar la instal·lació de sistemes operatius
 
@@ -41,4 +41,4 @@ Get-ComputerInfo | Select-Object WindowsProductName, WindowsVersion, OsHardwareA
 - Per a cada Extra: objectiu, origen i versió, taula de decisions, post-instal·lació i comprovació.
 
 ---
-[← Anterior: i.2](17-i2-dependencies.md) · [Inici](README.md) · [Següent: Avaluació →](19-avaluacio.md)
+[← Anterior: i.2](17-i2-dependencies.md) · [Inici](README.md) · [Següent: Abans de lliurar →](19-abans-de-lliurar.md)
