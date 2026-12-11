@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA3 · Automatització de tasques](README.md)
+
 [← Anterior: d.1](04-d1-vagrant-maquines.md) · [Inici](README.md) · [Següent: g.1 →](06-g1-copies-proxmox.md)
 
 # d.2 · Còpies periòdiques del programari instal·lat

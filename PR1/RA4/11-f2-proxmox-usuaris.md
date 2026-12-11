@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA4 · Administració remota](README.md)
+
 [← Anterior: f.1](10-f1-comptes-acces.md) · [Inici](README.md) · [Següent: f.3 →](12-f3-sessions-simultanies.md)
 
 # f.2 · Usuaris i grups de Proxmox

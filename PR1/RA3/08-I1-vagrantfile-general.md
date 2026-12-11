@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA3 · Automatització de tasques](README.md)
+
 [← Anterior: h.1](07-h1-manual-copies.md) · [Inici](README.md) · [Següent: I.2–I.5 →](09-I-ansible.md)
 
 # I.1 · Vagrantfile general: quatre màquines, quatre xarxes i br0

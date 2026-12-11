@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA3 · Automatització de tasques](README.md)
+
 [← Anterior: b.2](03-b2-comprovacio-apagada.md) · [Inici](README.md) · [Següent: d.2 →](05-d2-copies-programari.md)
 
 # d.1 · Configurar les màquines virtuals amb Vagrant

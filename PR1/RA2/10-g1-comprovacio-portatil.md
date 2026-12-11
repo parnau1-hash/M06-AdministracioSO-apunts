@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA2 · Processos i serveis de xarxa](README.md)
+
 [← Anterior: e.1](09-e1-apagada-proxmox.md) · [Inici](README.md) · [Següent: g.2 →](11-g2-comprovacio-vagrant.md)
 
 # g.1 · Comprovar els serveis de les VM del portàtil

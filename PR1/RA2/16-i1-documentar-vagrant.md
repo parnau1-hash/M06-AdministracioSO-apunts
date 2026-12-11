@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA2 · Processos i serveis de xarxa](README.md)
+
 [← Anterior: g.6](15-g6-apagada-supermicro.md) · [Inici](README.md) · [Següent: i.2 →](17-i2-dependencies.md)
 
 # i.1 · Documentar els serveis gestionats amb Vagrant

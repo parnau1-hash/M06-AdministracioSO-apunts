@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › **RA4 · Administració remota**
+
 # M06 · PR1 · RA4 — Administració remota del sistema operatiu en xarxa
 
 Guia de consulta del CFGS ASIX (curs 2026-27). La RA4 avalua que sàpigues **administrar a distància** cada sistema del PR1 (US1–US4, WS1, WC1, UD1, el Proxmox del CPD, el TrueNAS, AWS) amb el mètode adequat (SSH amb claus, túnels, Escriptori remot, PowerShell Remoting, RSAT i consoles web), amb **comptes nominals** i per **canals xifrats**, i que ho documentis. **No substitueix la rúbrica oficial ni les indicacions del professorat.**

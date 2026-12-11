@@ -1,4 +1,6 @@
-# Resum de la RA6 · Integració de sistemes operatius lliures i propietaris
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA6 · Integració de sistemes](README.md)
+
+# Resum · PR1 · RA6 · Integració de sistemes operatius lliures i propietaris
 
 [Inici](README.md)
 

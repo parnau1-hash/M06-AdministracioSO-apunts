@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA4 · Administració remota](README.md)
+
 [← Anterior: b.1](05-b1-serveis-sessio.md) · [Inici](README.md) · [Següent: d.1 →](07-d1-serveis-acces.md)
 
 # c.1 · Eines d'administració remota del mateix sistema operatiu

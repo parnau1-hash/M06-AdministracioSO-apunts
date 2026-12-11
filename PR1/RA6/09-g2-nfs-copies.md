@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA6 · Integració de sistemes](README.md)
+
 [← Anterior: g.1](08-g1-virtualbox.md) · [Inici](README.md) · [Següent: h.1 →](10-h1-documentacio.md)
 
 # g.2 · Accedir a l'NFS del TrueNAS per gestionar les còpies de seguretat

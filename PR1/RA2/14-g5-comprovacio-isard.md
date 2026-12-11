@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA2 · Processos i serveis de xarxa](README.md)
+
 [← Anterior: g.4](13-g4-comprovacio-aws.md) · [Inici](README.md) · [Següent: g.6 →](15-g6-apagada-supermicro.md)
 
 # g.5 · Comprovar els serveis al núvol (Isard)

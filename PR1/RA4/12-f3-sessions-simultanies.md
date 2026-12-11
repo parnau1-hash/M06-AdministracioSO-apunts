@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA4 · Administració remota](README.md)
+
 [← Anterior: f.2](11-f2-proxmox-usuaris.md) · [Inici](README.md) · [Següent: f.4 →](13-f4-administradors-domini.md)
 
 # f.3 · Dues o més sessions remotes simultànies al WS1 (MSTSC)

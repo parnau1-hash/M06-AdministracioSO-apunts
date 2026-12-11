@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA2 · Processos i serveis de xarxa](README.md)
+
 [← Anterior: g.3](12-g3-comprovacio-proxmox.md) · [Inici](README.md) · [Següent: g.5 →](14-g5-comprovacio-isard.md)
 
 # g.4 · Comprovar els serveis al núvol (AWS)

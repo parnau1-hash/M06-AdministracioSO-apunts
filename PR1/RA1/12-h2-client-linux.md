@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA1 · Servei de directori](README.md)
+
 [← Anterior: h.1](11-h1-client-windows.md) · [Inici](README.md) · [Següent: i.1 →](13-i1-eines-comandes.md)
 
 # h.2 · Integrar el client Linux al domini

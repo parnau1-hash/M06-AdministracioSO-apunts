@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › **RA6 · Integració de sistemes**
+
 # M06 · PR1 · RA6 — Integració de sistemes operatius lliures i propietaris
 
 Guia de consulta del CFGS ASIX (curs 2026-27). La RA6 tracta la **convivència** dels sistemes lliures (Ubuntu, Proxmox, TrueNAS) i propietaris (Windows Server 2025, Windows 11) del PR1: per què hi són tots dos, com es comprova que es veuen a la xarxa i com **comparteixen recursos** (l'NFS de còpies del TrueNAS, les carpetes SMB del WS1, el portapapers i les carpetes de VirtualBox) amb els permisos que toquen. **No substitueix la rúbrica oficial ni les indicacions del professorat.**

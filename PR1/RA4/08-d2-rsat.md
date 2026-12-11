@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA4 · Administració remota](README.md)
+
 [← Anterior: d.1](07-d1-serveis-acces.md) · [Inici](README.md) · [Següent: e.1 →](09-e1-gestio-serveis.md)
 
 # d.2 · RSAT a Windows 11: administrar WS1 des de WC1

@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA6 · Integració de sistemes](README.md)
+
 ← Anterior · [Inici](README.md) · [Següent: Teoria →](01-teoria-integracio.md)
 
 # Context · La RA6 dins del PR1: sistemes diferents que comparteixen recursos

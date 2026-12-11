@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA2 · Processos i serveis de xarxa](README.md)
+
 [← Anterior: d.4](07-d4-aws.md) · [Inici](README.md) · [Següent: e.1 →](09-e1-apagada-proxmox.md)
 
 # d.5 · Iniciar els serveis al núvol (Isard)

@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA1 · Servei de directori](README.md)
+
 [← Anterior: d.1](04-d1-configuracio-dc.md) · [Inici](README.md) · [Següent: e.1 →](06-e1-dns.md)
 
 # d.2 · Distribuir programari amb una GPO

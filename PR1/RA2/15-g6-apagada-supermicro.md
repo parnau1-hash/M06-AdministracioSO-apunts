@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA2 · Processos i serveis de xarxa](README.md)
+
 [← Anterior: g.5](14-g5-comprovacio-isard.md) · [Inici](README.md) · [Següent: i.1 →](16-i1-documentar-vagrant.md)
 
 # g.6 · Comprovar l'apagada del servidor Supermicro

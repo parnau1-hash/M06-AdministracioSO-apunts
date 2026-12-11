@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA1 · Servei de directori](README.md)
+
 [← Anterior: h.2](12-h2-client-linux.md) · [Inici](README.md) · [Següent: j.1 →](14-j1-documentacio.md)
 
 # i.1 · Eines gràfiques i comandes d'administració

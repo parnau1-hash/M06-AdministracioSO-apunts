@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA2 · Processos i serveis de xarxa](README.md)
+
 [← Anterior: g.1](10-g1-comprovacio-portatil.md) · [Inici](README.md) · [Següent: g.3 →](12-g3-comprovacio-proxmox.md)
 
 # g.2 · Comprovar els serveis gestionats amb Vagrant

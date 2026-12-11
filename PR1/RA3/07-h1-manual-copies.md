@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA3 · Automatització de tasques](README.md)
+
 [← Anterior: g.1](06-g1-copies-proxmox.md) · [Inici](README.md) · [Següent: I.1 →](08-I1-vagrantfile-general.md)
 
 # h.1 · Manual de creació i ús de les còpies automàtiques

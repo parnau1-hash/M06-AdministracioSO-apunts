@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA1 · Servei de directori](README.md)
+
 [← Anterior: b.1](02-b1-usuaris-grups-gpo.md) · [Inici](README.md) · [Següent: d.1 →](04-d1-configuracio-dc.md)
 
 # c.1 · Instal·lar AD DS i promoure el controlador de domini

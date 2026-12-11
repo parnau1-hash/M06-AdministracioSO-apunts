@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA3 · Automatització de tasques](README.md)
+
 [← Anterior: d.2](05-d2-copies-programari.md) · [Inici](README.md) · [Següent: h.1 →](07-h1-manual-copies.md)
 
 # g.1 · Programar les còpies de les VM del CPD amb l'eina gràfica de Proxmox

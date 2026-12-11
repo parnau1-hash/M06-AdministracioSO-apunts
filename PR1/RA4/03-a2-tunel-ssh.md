@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA4 · Administració remota](README.md)
+
 [← Anterior: a.1](02-a1-inventari.md) · [Inici](README.md) · [Següent: a.3 →](04-a3-claus-ansible.md)
 
 # a.2 · Túnel SSH: la web de Proxmox com si fos 127.0.0.1:4444

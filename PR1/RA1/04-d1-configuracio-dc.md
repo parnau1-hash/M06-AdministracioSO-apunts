@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA1 · Servei de directori](README.md)
+
 [← Anterior: c.1](03-c1-instal-lacio.md) · [Inici](README.md) · [Següent: d.2 →](05-d2-programari-gpo.md)
 
 # d.1 · Configurar el controlador de domini

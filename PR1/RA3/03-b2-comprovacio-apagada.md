@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA3 · Automatització de tasques](README.md)
+
 [← Anterior: b.1](02-b1-apagada-proxmox.md) · [Inici](README.md) · [Següent: d.1 →](04-d1-vagrant-maquines.md)
 
 # b.2 · Comprovar l'apagada programada abans de confiar-hi

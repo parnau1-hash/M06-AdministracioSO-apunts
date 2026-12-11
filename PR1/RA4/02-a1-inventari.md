@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA4 · Administració remota](README.md)
+
 [← Anterior: Teoria](01-teoria-acces-remot.md) · [Inici](README.md) · [Següent: a.2 →](03-a2-tunel-ssh.md)
 
 # a.1 · Inventari dels mètodes d'accés i d'administració remota

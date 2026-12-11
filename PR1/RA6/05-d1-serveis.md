@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA6 · Integració de sistemes](README.md)
+
 [← Anterior: c.1](04-c1-connectivitat.md) · [Inici](README.md) · [Següent: e.2 →](06-e2-nfs-truenas.md)
 
 # d.1 · Serveis que permeten compartir recursos en xarxa

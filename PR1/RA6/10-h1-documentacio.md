@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA6 · Integració de sistemes](README.md)
+
 [← Anterior: g.2](09-g2-nfs-copies.md) · [Inici](README.md) · Següent →
 
 # h.1 · Documentar la configuració dels serveis de compartició

@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA6 · Integració de sistemes](README.md)
+
 [← Anterior: f.1](07-f1-comprovar.md) · [Inici](README.md) · [Següent: g.2 →](09-g2-nfs-copies.md)
 
 # g.1 · VirtualBox: portapapers bidireccional i carpetes compartides

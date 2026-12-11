@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA3 · Automatització de tasques](README.md)
+
 [← Anterior: Teoria](01-teoria-automatitzacio.md) · [Inici](README.md) · [Següent: b.2 →](03-b2-comprovacio-apagada.md)
 
 # b.1 · Programar l'apagada automàtica del Proxmox

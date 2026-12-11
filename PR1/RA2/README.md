@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › **RA2 · Processos i serveis de xarxa**
+
 # M06 · PR1 · RA2 — Administració de processos i serveis de xarxa
 
 Guia de consulta del CFGS ASIX (curs 2026-27). La RA2 és el **gruix del primer projecte**: has d'iniciar, comprovar i documentar els serveis de xarxa de tota la infraestructura en cinc entorns (portàtil, **Vagrant**, CPD Proxmox, AWS i Isard). **No substitueix la rúbrica oficial ni les indicacions del professorat.**

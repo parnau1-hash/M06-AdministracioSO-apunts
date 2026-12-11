@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA2 · Processos i serveis de xarxa](README.md)
+
 [← Anterior: g.2](11-g2-comprovacio-vagrant.md) · [Inici](README.md) · [Següent: g.4 →](13-g4-comprovacio-aws.md)
 
 # g.3 · Comprovar els serveis del CPD (Proxmox)

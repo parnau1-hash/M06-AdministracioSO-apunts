@@ -1,4 +1,6 @@
-# Resum de la RA4 · Administració remota del sistema operatiu en xarxa
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA4 · Administració remota](README.md)
+
+# Resum · PR1 · RA4 · Administració remota del sistema operatiu en xarxa
 
 [Inici](README.md)
 

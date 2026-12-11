@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA4 · Administració remota](README.md)
+
 [← Anterior: e.1](09-e1-gestio-serveis.md) · [Inici](README.md) · [Següent: f.2 →](11-f2-proxmox-usuaris.md)
 
 # f.1 · Comptes d'usuari per a l'accés remot

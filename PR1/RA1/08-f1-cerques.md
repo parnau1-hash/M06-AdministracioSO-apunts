@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA1 · Servei de directori](README.md)
+
 [← Anterior: e.3](07-e3-sessions-remotes.md) · [Inici](README.md) · [Següent: g.1 →](09-g1-sessio-windows.md)
 
 # f.1 · Fer cerques al directori

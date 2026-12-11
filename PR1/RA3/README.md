@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › **RA3 · Automatització de tasques**
+
 # M06 · PR1 · RA3 — Automatització de tasques del sistema
 
 Guia de consulta del CFGS ASIX (curs 2026-27). La RA3 té dues parts: **planificar tasques** (apagada automàtica del Proxmox, còpies de seguretat periòdiques i el manual de les còpies) i **desplegar automàticament** la infraestructura de serveis de xarxa amb **Vagrant i Ansible** (US1–US4, les quatre xarxes i el pont br0). **No substitueix la rúbrica oficial ni les indicacions del professorat.**

@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › **RA1 · Servei de directori**
+
 # M06 · PR1 · RA1 — Administració del servei de directori
 
 Guia de consulta del CFGS ASIX (curs 2026-27). Hi trobaràs, apartat per apartat de la rúbrica, què has de saber i com es fa al projecte. **No substitueix la rúbrica oficial ni les indicacions del professorat.**

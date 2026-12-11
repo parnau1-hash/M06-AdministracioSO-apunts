@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA1 · Servei de directori](README.md)
+
 [← Anterior: g.1](09-g1-sessio-windows.md) · [Inici](README.md) · [Següent: h.1 →](11-h1-client-windows.md)
 
 # g.2 · Iniciar sessió amb un compte del domini (Linux)

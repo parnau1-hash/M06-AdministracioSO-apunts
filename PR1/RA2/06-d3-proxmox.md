@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA2 · Processos i serveis de xarxa](README.md)
+
 [← Anterior: d.2](05-d2-us2-us3-us4.md) · [Inici](README.md) · [Següent: d.4 →](07-d4-aws.md)
 
 # d.3 · Iniciar els serveis del CPD (Proxmox)

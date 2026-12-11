@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA6 · Integració de sistemes](README.md)
+
 [← Anterior: d.1](05-d1-serveis.md) · [Inici](README.md) · [Següent: f.1 →](07-f1-comprovar.md)
 
 # e.2 · Recurs NFS «BackUps» de 10 GB al TrueNAS

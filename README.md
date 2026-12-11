@@ -1,15 +1,25 @@
 # M06 · Administració de sistemes operatius — Apunts
 
-CFGS ASIX · Curs 2026-27 · Projecte PR1
+CFGS ASIX · Curs 2026-27
 
-Guies de consulta del projecte PR1, a la carpeta [`PR1/`](PR1/): una subcarpeta per resultat d'aprenentatge (RA). Cada RA té una mini wiki (una pàgina per apartat de la rúbrica), un resum i la versió en PDF.
+Guies de consulta organitzades **per projecte**. Cada resultat d'aprenentatge (RA) té una mini wiki (una pàgina per apartat de la rúbrica), un resum i la versió en PDF. Fes clic al botó de la RA que vulguis consultar.
 
-| RA | Tema | Wiki | Resum | PDF |
-|---|---|---|---|---|
-| RA1 | Administració del servei de directori | [RA1/README.md](PR1/RA1/README.md) | [RA1/RESUM.md](PR1/RA1/RESUM.md) | [Guia](PR1/RA1/pdf/PR1_M06_RA1_Guia.pdf) · [Resum](PR1/RA1/pdf/PR1_M06_RA1_Resum.pdf) |
-| RA2 | Administració de processos del sistema (Vagrant i serveis de xarxa) | [RA2/README.md](PR1/RA2/README.md) | [RA2/RESUM.md](PR1/RA2/RESUM.md) | [Guia](PR1/RA2/pdf/PR1_M06_RA2_Guia.pdf) · [Resum](PR1/RA2/pdf/PR1_M06_RA2_Resum.pdf) |
-| RA3 | Automatització de tasques del sistema (apagada, còpies, Vagrant i Ansible) | [RA3/README.md](PR1/RA3/README.md) | [RA3/RESUM.md](PR1/RA3/RESUM.md) | [Guia](PR1/RA3/pdf/PR1_M06_RA3_Guia.pdf) · [Resum](PR1/RA3/pdf/PR1_M06_RA3_Resum.pdf) |
-| RA4 | Administració remota del sistema operatiu en xarxa (SSH, túnels, Escriptori remot, RSAT, Proxmox) | [RA4/README.md](PR1/RA4/README.md) | [RA4/RESUM.md](PR1/RA4/RESUM.md) | [Guia](PR1/RA4/pdf/PR1_M06_RA4_Guia.pdf) · [Resum](PR1/RA4/pdf/PR1_M06_RA4_Resum.pdf) |
-| RA6 | Integració de sistemes operatius lliures i propietaris (NFS al TrueNAS, SMB, VirtualBox, connectivitat) | [RA6/README.md](PR1/RA6/README.md) | [RA6/RESUM.md](PR1/RA6/RESUM.md) | [Guia](PR1/RA6/pdf/PR1_M06_RA6_Guia.pdf) · [Resum](PR1/RA6/pdf/PR1_M06_RA6_Resum.pdf) |
+## Projecte 1 (PR1)
+
+| RA | Wiki | Resum | PDF |
+|---|---|---|---|
+| [![PR1 · RA1](https://img.shields.io/badge/PR1%20%C2%B7%20RA1-Servei%20de%20directori-1F3A5F?style=for-the-badge)](PR1/RA1/README.md)<br><sub>Administració del servei de directori (Active Directory)</sub> | [![Wiki](https://img.shields.io/badge/Wiki-obrir-1F6FB2?style=for-the-badge)](PR1/RA1/README.md) | [![Resum](https://img.shields.io/badge/Resum-obrir-2E7D32?style=for-the-badge)](PR1/RA1/RESUM.md) | [![Guia PDF](https://img.shields.io/badge/Guia-PDF-B22222?style=for-the-badge)](PR1/RA1/pdf/PR1_M06_RA1_Guia.pdf) [![Resum PDF](https://img.shields.io/badge/Resum-PDF-B22222?style=for-the-badge)](PR1/RA1/pdf/PR1_M06_RA1_Resum.pdf) |
+| [![PR1 · RA2](https://img.shields.io/badge/PR1%20%C2%B7%20RA2-Processos%20i%20serveis%20de%20xarxa-1F3A5F?style=for-the-badge)](PR1/RA2/README.md)<br><sub>Administració de processos i serveis de xarxa (Vagrant)</sub> | [![Wiki](https://img.shields.io/badge/Wiki-obrir-1F6FB2?style=for-the-badge)](PR1/RA2/README.md) | [![Resum](https://img.shields.io/badge/Resum-obrir-2E7D32?style=for-the-badge)](PR1/RA2/RESUM.md) | [![Guia PDF](https://img.shields.io/badge/Guia-PDF-B22222?style=for-the-badge)](PR1/RA2/pdf/PR1_M06_RA2_Guia.pdf) [![Resum PDF](https://img.shields.io/badge/Resum-PDF-B22222?style=for-the-badge)](PR1/RA2/pdf/PR1_M06_RA2_Resum.pdf) |
+| [![PR1 · RA3](https://img.shields.io/badge/PR1%20%C2%B7%20RA3-Automatitzaci%C3%B3%20de%20tasques-1F3A5F?style=for-the-badge)](PR1/RA3/README.md)<br><sub>Apagada, còpies de seguretat, Vagrant i Ansible</sub> | [![Wiki](https://img.shields.io/badge/Wiki-obrir-1F6FB2?style=for-the-badge)](PR1/RA3/README.md) | [![Resum](https://img.shields.io/badge/Resum-obrir-2E7D32?style=for-the-badge)](PR1/RA3/RESUM.md) | [![Guia PDF](https://img.shields.io/badge/Guia-PDF-B22222?style=for-the-badge)](PR1/RA3/pdf/PR1_M06_RA3_Guia.pdf) [![Resum PDF](https://img.shields.io/badge/Resum-PDF-B22222?style=for-the-badge)](PR1/RA3/pdf/PR1_M06_RA3_Resum.pdf) |
+| [![PR1 · RA4](https://img.shields.io/badge/PR1%20%C2%B7%20RA4-Administraci%C3%B3%20remota-1F3A5F?style=for-the-badge)](PR1/RA4/README.md)<br><sub>SSH, túnels, Escriptori remot, RSAT i Proxmox</sub> | [![Wiki](https://img.shields.io/badge/Wiki-obrir-1F6FB2?style=for-the-badge)](PR1/RA4/README.md) | [![Resum](https://img.shields.io/badge/Resum-obrir-2E7D32?style=for-the-badge)](PR1/RA4/RESUM.md) | [![Guia PDF](https://img.shields.io/badge/Guia-PDF-B22222?style=for-the-badge)](PR1/RA4/pdf/PR1_M06_RA4_Guia.pdf) [![Resum PDF](https://img.shields.io/badge/Resum-PDF-B22222?style=for-the-badge)](PR1/RA4/pdf/PR1_M06_RA4_Resum.pdf) |
+| [![PR1 · RA6](https://img.shields.io/badge/PR1%20%C2%B7%20RA6-Integraci%C3%B3%20de%20sistemes-1F3A5F?style=for-the-badge)](PR1/RA6/README.md)<br><sub>NFS al TrueNAS, SMB, VirtualBox i connectivitat</sub> | [![Wiki](https://img.shields.io/badge/Wiki-obrir-1F6FB2?style=for-the-badge)](PR1/RA6/README.md) | [![Resum](https://img.shields.io/badge/Resum-obrir-2E7D32?style=for-the-badge)](PR1/RA6/RESUM.md) | [![Guia PDF](https://img.shields.io/badge/Guia-PDF-B22222?style=for-the-badge)](PR1/RA6/pdf/PR1_M06_RA6_Guia.pdf) [![Resum PDF](https://img.shields.io/badge/Resum-PDF-B22222?style=for-the-badge)](PR1/RA6/pdf/PR1_M06_RA6_Resum.pdf) |
+
+## Projecte 2 (PR2)
+
+![PR2](https://img.shields.io/badge/PR2-properament-9E9E9E?style=for-the-badge)
+
+Els apunts del segon projecte aniran a la carpeta `PR2/`. Cada guia indica a dalt de tot a quin projecte pertany (per exemple, *M06 › Projecte 1 (PR1) › RA1*).
+
+---
 
 Aquests apunts **no substitueixen la rúbrica oficial ni les indicacions del professorat**. Les comandes s'han contrastat amb la documentació oficial: comprova-les al teu entorn i fes instantànies abans de les accions de risc.

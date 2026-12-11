@@ -1,3 +1,5 @@
+[M06](../../README.md) › **Projecte 1 (PR1)** › [RA6 · Integració de sistemes](README.md)
+
 [← Anterior: e.2](06-e2-nfs-truenas.md) · [Inici](README.md) · [Següent: g.1 →](08-g1-virtualbox.md)
 
 # f.1 · Comprovar el funcionament de tots els serveis de compartició
