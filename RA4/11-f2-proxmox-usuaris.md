@@ -48,11 +48,6 @@ pveum acl list
 - `profe/profe` és una contrasenya feble que demana l'esquema per a la correcció: no la facis servir per a res més i no la posis enlloc més.
 - `root@pam` queda només per a emergències. Recomanació: **2FA** (TOTP) als usuaris del grup (*Centre de dades → Permisos → Dos factors*).
 
-## Què has de lliurar
-
-- Captures de *Permisos → Usuaris*, *Grups* i *Permisos* (ACL del grup `admins` a `/` amb `Administrator`).
-- La sortida de `pveum user list`, `pveum group list` i `pveum acl list`.
-- Una captura d'inici de sessió amb un usuari del grup (i amb `profe`).
 
 ---
 [← Anterior: f.1](10-f1-comptes-acces.md) · [Inici](README.md) · [Següent: f.3 →](12-f3-sessions-simultanies.md)

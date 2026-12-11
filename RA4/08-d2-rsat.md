@@ -60,11 +60,6 @@ Després, **a WS1** (o des d'UD1 amb `ldapsearch -Y GSSAPI`), comprova que l'usu
 | La consola diu que no troba el domini | WC1 no fa servir WS1 com a DNS, o has entrat amb un compte local | `ipconfig /all`; tanca la sessió i entra amb `GRUPX\usuari` |
 | *Accés denegat* en crear l'usuari | El compte no té permisos al domini | Fes servir un administrador del domini (f.4) |
 
-## Què has de lliurar
-
-- La llista de capacitats RSAT instal·lades (`Get-WindowsCapability ... Installed`).
-- Captures de les consoles a WC1 **connectades a WS1** (el nom del servidor ha de sortir a la captura).
-- Una acció feta des de WC1 i comprovada a WS1 (p. ex. l'usuari de prova creat a `dsa.msc` i vist amb `Get-ADUser` o a WS1).
 
 ---
 [← Anterior: d.1](07-d1-serveis-acces.md) · [Inici](README.md) · [Següent: e.1 →](09-e1-gestio-serveis.md)

@@ -49,11 +49,6 @@ Has de veure **dues sessions `Active`** (`rdp-tcp#…`) de dos usuaris diferents
 - Fer-les **una darrere l'altra** en lloc de simultànies.
 - No mostrar `qwinsta` amb les dues sessions alhora.
 
-## Què has de lliurar
-
-- La configuració del WS1 (RDP, NLA, tallafoc) amb les sortides de comprovació.
-- La captura de `qwinsta` amb **dues sessions `Active` simultànies** de comptes diferents (i, si vols, el missatge de la tercera).
-- Una frase sobre el límit de dues sessions i què caldria per tenir-ne més (rol RDS i llicències).
 
 ---
 [← Anterior: f.2](11-f2-proxmox-usuaris.md) · [Inici](README.md) · [Següent: f.4 →](13-f4-administradors-domini.md)

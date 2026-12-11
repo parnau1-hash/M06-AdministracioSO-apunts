@@ -45,10 +45,6 @@ Invoke-Command -ComputerName ws1 -ScriptBlock { hostname; (Get-ADDomain).DNSRoot
 - Fer la prova des de la mateixa màquina (`ssh localhost`): no és remota.
 - Oblidar algun sistema on fas servir accés remot (el Proxmox, el TrueNAS).
 
-## Què has de lliurar
-
-- Una taula sistema | eina pròpia | prova, amb **tots** els sistemes on fas servir accés remot.
-- Per a cada sistema, una captura o sortida de la prova feta **des d'un altre equip**.
 
 ---
 [← Anterior: b.1](05-b1-serveis-sessio.md) · [Inici](README.md) · [Següent: d.1 →](07-d1-serveis-acces.md)

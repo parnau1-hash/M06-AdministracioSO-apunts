@@ -43,11 +43,5 @@ Get-GPO -All | Select DisplayName,GpoStatus
 
 **Errors habituals.** Copiar una taula d'objectes d'un altre lloc que no coincideix amb el teu AD; oblidar els equips perquè la cerca es limita a una UO; no dir per a què serveix cada objecte.
 
-## Què has de lliurar
-
-- Una taula d'inventari amb les columnes Objecte · Tipus · Ubicació (UO) · Funció · Com es comprova.
-- La sortida de les comandes `Get-AD*` que confirma la taula.
-- Un diagrama de l'arbre del domini (pot ser el mateix de j.1).
-
 ---
 [← Anterior: Context](00-infraestructura.md) · [Inici](README.md) · [Següent: b.1 →](02-b1-usuaris-grups-gpo.md)

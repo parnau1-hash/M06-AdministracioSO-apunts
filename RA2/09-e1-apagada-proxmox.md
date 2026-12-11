@@ -77,12 +77,6 @@ Una taula: convidat · com s'ha aturat (ACPI o agent) · hora d'inici i fi de l'
 
 **Errors habituals.** Dir *«s'ha apagat bé»* sense cap registre. Fer la prova amb *Stop*. VM sense agent ni ACPI que Proxmox acaba forçant. VM amb HA, que segueixen les seves pròpies regles.
 
-## Què has de lliurar
-
-- Els serveis actius abans de la prova.
-- Les línies de `journalctl -b -1 -u pve-guests` del node, comentades (ordre i temps).
-- Els registres d'apagada d'almenys una VM Linux i una de Windows (1074/6006, sense 6008).
-- La taula de conclusions.
 
 ---
 [← Anterior: d.5](08-d5-isard.md) · [Inici](README.md) · [Següent: g.1 →](10-g1-comprovacio-portatil.md)

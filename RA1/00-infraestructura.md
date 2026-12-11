@@ -28,14 +28,9 @@ flowchart LR
 
 **Noms.** Substitueix sempre `X`, `xxx` i `yyy` pels valors del teu grup. Els exemples de la teoria fan servir `asix.local`, però al projecte has de fer servir el domini de tercer nivell del PR1.
 
-### Quan un apartat està ben fet
+### Instal·lat ≠ funciona ≠ documentat
 
-Un apartat està ben fet quan **funciona per a un client, aguanta un reinici i està documentat**. Fet però incomplet o sense evidències no n'hi ha prou. Abans de lliurar, repassa la llista de la pàgina [Abans de lliurar](15-abans-de-lliurar.md).
-
-## Què has de lliurar
-
-- Un diagrama de la topologia de la RA1 amb WS1, WC1, UD1 i US1, les xarxes i les adreces reals del grup.
-- La taula de noms (FQDN) i adreces de cada màquina.
+Un servei no està llest fins que **funciona per a un client, aguanta un reinici i està documentat**.
 
 ---
 ← Anterior · [Inici](README.md) · [Següent: a.1 →](01-a1-objectes.md)

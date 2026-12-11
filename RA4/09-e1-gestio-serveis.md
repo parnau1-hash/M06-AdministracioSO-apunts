@@ -45,7 +45,7 @@ A d.1 has deixat els serveis funcionant; aquí es mira que els sàpigues **gesti
 
 PuTTY (SSH i túnels a Windows), WinSCP (transferència), Remmina (RDP, SSH i VNC des de Linux), MobaXterm. No compten per a c.1, però sí com a eines de gestió per a e.1.
 
-## Taula per a la memòria
+## Taula resum
 
 | Servei | Acció de gestió | Ordre | Eina gràfica | Evidència |
 |---|---|---|---|---|
@@ -55,11 +55,6 @@ PuTTY (SSH i túnels a Windows), WinSCP (transferència), Remmina (RDP, SSH i VN
 | RDP (WS1) | Inicis remots | `Get-WinEvent ... 4624` | Visor d'esdeveniments | Captura |
 | Fitxers | Pujar la memòria a US1 | `scp` | WinSCP | Captura |
 
-## Què has de lliurar
-
-- La taula de gestió (servei | acció | ordre | eina gràfica | evidència) amb ordres **i** eines gràfiques.
-- Un canvi de configuració d'SSH fet amb el procediment segur (`sshd -t`, `reload`, nova connexió).
-- Les sessions actives d'un servei i com en tanques una; els registres d'accés (Linux i Windows).
 
 ---
 [← Anterior: d.2](08-d2-rsat.md) · [Inici](README.md) · [Següent: f.1 →](10-f1-comptes-acces.md)

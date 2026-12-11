@@ -38,10 +38,5 @@ Compte: si WS1 està apagat, WC1 et pot deixar entrar amb les **credencials en m
 
 **Errors habituals.** Entrar amb un compte local amb el mateix nom; desfasament horari; contrasenya caducada o que s'ha de canviar en el primer inici.
 
-## Què has de lliurar
-
-- La sessió RDP a WS1 amb un compte del domini.
-- La sessió local a WC1 amb un compte del domini i la sortida de `whoami`, `%LOGONSERVER%` i `klist`.
-
 ---
 [← Anterior: f.1](08-f1-cerques.md) · [Inici](README.md) · [Següent: g.2 →](10-g2-sessio-linux.md)

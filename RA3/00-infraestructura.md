@@ -86,11 +86,6 @@ Les tasques programades no poden trepitjar-se. Aquest és el calendari (l'hora d
 | Dl–dv 20:00 | Còpia de les VM del CPD a l'NFS del TrueNAS | g.1 |
 | Dl–dv 21:00 | Apagada **simulada** del Proxmox: avís i registre, el node no s'apaga (si hi ha una còpia en curs, espera) | b.1 |
 
-## Què has de lliurar
-
-- Una taula com la de *Què s'automatitza i on* amb **les teves** màquines, hores i eines.
-- El calendari de les tasques del teu grup, justificant que no se solapen.
-- L'adreçament real del teu grup (Host-Only, interna i el teu bloc d'adreces).
 
 ---
 ← Anterior · [Inici](README.md) · [Següent: Teoria →](01-teoria-automatitzacio.md)

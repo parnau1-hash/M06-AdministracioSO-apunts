@@ -38,11 +38,6 @@ Al principi del Vagrantfile i de cada script, comentaris que expliquin què fa c
 
 **Errors habituals.** Documentar serveis que el Vagrantfile no instal·la (comentats o fets a mà). No dir d'on surten els fitxers. Una llista de serveis sense ports, ni processos, ni comprovació.
 
-## Què has de lliurar
-
-- Una fitxa per a cada servei d'US1, US2, US3 i US4 amb les set columnes.
-- El Vagrantfile i els scripts comentats (o un annex amb el codi i un apartat que l'expliqui).
-- La sortida que confirma procés, usuari i port de cada servei.
 
 ---
 [← Anterior: g.6](15-g6-apagada-supermicro.md) · [Inici](README.md) · [Següent: i.2 →](17-i2-dependencies.md)

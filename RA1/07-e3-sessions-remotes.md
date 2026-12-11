@@ -27,11 +27,5 @@ Aquest apartat coincideix amb part de la RA4: pots fer servir la mateixa evidèn
 
 **Errors habituals.** Fer les dues connexions amb el mateix compte (la segona expulsa la primera); fer-les en moments diferents; no mostrar `qwinsta` amb les dues sessions alhora.
 
-## Què has de lliurar
-
-- Com has activat RDP i quins comptes hi poden entrar.
-- Una captura de `qwinsta` (o del Gestor de tasques → Usuaris) amb **dues sessions simultànies de comptes diferents**, i de quins equips venen.
-- Una frase sobre el límit de dues connexions i què caldria per tenir-ne més.
-
 ---
 [← Anterior: e.1](06-e1-dns.md) · [Inici](README.md) · [Següent: f.1 →](08-f1-cerques.md)

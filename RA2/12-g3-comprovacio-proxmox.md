@@ -41,11 +41,6 @@ Dins d'una VM, la seqüència d'arrencada: `systemd-analyze critical-chain apach
 
 **Errors habituals.** Engegar les VM a mà després del reinici i presentar-ho com si haguessin arrencat soles. Proves només des de la consola del node. Muntatges NFS que no tornen perquè falta `_netdev` o perquè el client arrenca abans que el TrueNAS.
 
-## Què has de lliurar
-
-- El registre de `pve-guests` de l'arrencada (ordre real) i `qm list` / `pct list` després del reinici.
-- Almenys quatre serveis provats des d'un client després del reinici, amb sortides.
-- Una cadena d'arrencada comentada d'un servei dins d'una VM.
 
 ---
 [← Anterior: g.2](11-g2-comprovacio-vagrant.md) · [Inici](README.md) · [Següent: g.4 →](13-g4-comprovacio-aws.md)

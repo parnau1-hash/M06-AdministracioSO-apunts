@@ -65,11 +65,6 @@ Comenta què hi veus: quant ha trigat, què ha hagut d'esperar el DNS (normalmen
 
 **Errors habituals.** Provar-ho tot amb `localhost`. Fer `dig` sense `@servidor` (respon el DNS de la NAT i no saps qui ha contestat). Matriu sense sortides, només amb «OK».
 
-## Què has de lliurar
-
-- La matriu de proves completa, amb la sortida de cada prova en text i un comentari.
-- La prova de reproducció (`destroy` + `up`) d'almenys una màquina.
-- `systemd-analyze critical-chain` d'un servei de cada màquina, comentat.
 
 ---
 [← Anterior: g.1](10-g1-comprovacio-portatil.md) · [Inici](README.md) · [Següent: g.3 →](12-g3-comprovacio-proxmox.md)

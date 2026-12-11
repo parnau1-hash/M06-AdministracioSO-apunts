@@ -152,11 +152,6 @@ systemctl enable --now named isc-dhcp-server apache2
 
 **Errors habituals.** Editar una provisió i fer `vagrant up`: no passa res perquè ja s'havia executat (cal `vagrant provision`). Fitxers que l'script copia de `/vagrant` però que no existeixen a la carpeta del projecte. Instal·lar serveis a mà dins de la VM (amb `vagrant destroy` es perden i no compten per al d.2). La box no es pot baixar perquè el registre ha tancat.
 
-## Què has de lliurar
-
-- El Vagrantfile complet i comentat i els scripts de provisió.
-- La sortida de `vagrant status` amb les quatre màquines *running*.
-- Per a cada màquina, `vagrant ssh usX -c "systemctl is-enabled ...; systemctl is-active ..."` amb els seus serveis.
 
 ---
 [← Anterior: d.1](02-d1-serveis-portatil.md) · [Inici](README.md) · [Següent: d.2 →](04-d2-us1.md)

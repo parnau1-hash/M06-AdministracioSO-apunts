@@ -145,10 +145,6 @@ dpkg -S $(sudo readlink /proc/<PID>/exe)   # de quin paquet ve el binari?
 
 A Windows: Gestor de tasques → *Detalls* → botó dret → *Obre la ubicació del fitxer* i *Propietats → Signatures digitals*; o `Get-Process -Id <PID> | Select-Object Path, Company`.
 
-## Què has de lliurar
-
-- No es lliura com a apartat propi, però **cada apartat d) i g)** ha de mostrar que entens els processos: PID, PPID, estat, usuari del servei i com arrenca.
-- Fes servir aquest vocabulari a la memòria: procés, dimoni, PID, senyal, unitat, habilitat, cadena d'arrencada.
 
 ---
 [← Anterior: Context](00-infraestructura.md) · [Inici](README.md) · [Següent: d.1 →](02-d1-serveis-portatil.md)

@@ -163,11 +163,6 @@ Aquestes dues línies, amb **data i hora**, són l'evidència de b.1: la tasca s
 | Les VM es tallen de cop | `poweroff -f` o temps `down` massa curts | `shutdown -h`; revisa l'ordre i els temps de la RA2 (d.3) |
 | El node s'apaga de veritat | Has posat `real` a la línia de cron | Treu el paràmetre: aquest curs l'apagada és simulada |
 
-## Què has de lliurar
-
-- El guió i el fitxer `/etc/cron.d/apagada-jornada` (o el `.service` i el `.timer`), amb comentaris.
-- La prova que **s'ha executat sola**: `journalctl -t apagada-jornada` i `journalctl -u cron` de l'endemà, amb la línia *SIMULADA* a les 21:00.
-- Una frase que expliqui per què l'apagada és simulada aquest curs, què canviaria per fer-la real (`real`) i per què ha de ser ordenada (relació amb la RA2).
 
 ---
 [← Anterior: Teoria](01-teoria-automatitzacio.md) · [Inici](README.md) · [Següent: b.2 →](03-b2-comprovacio-apagada.md)

@@ -133,12 +133,6 @@ ssh -v apuig@192.168.6X.12 2>&1 | grep "Authenticated"   # ... using "publickey"
 | Ansible falla amb `couldn't resolve module ansible.posix.authorized_key` | Només hi ha `ansible-core` | `ansible-galaxy collection install ansible.posix` |
 | Has copiat la clau amb `ssh-copy-id` | Funciona, però **no** és desplegament amb Ansible | Fes-ho amb el playbook: és el que avalua l'a.3 |
 
-## Què has de lliurar
-
-- El playbook (`admins.yml`) i la sortida de les dues execucions (la segona amb `changed=0`).
-- La prova d'accés sense contrasenya a **US1, US2, US3 i US4** (`BatchMode=yes`) des del teu equip.
-- La prova que l'accés per contrasenya està tancat (`Permission denied (publickey)`) i `sshd -T | grep -E 'passwordauth|permitroot'`.
-- Una frase sobre quina clau es copia al servidor i quina no ha de sortir mai del client. **Cap clau privada a la memòria.**
 
 ---
 [← Anterior: a.2](03-a2-tunel-ssh.md) · [Inici](README.md) · [Següent: b.1 →](05-b1-serveis-sessio.md)

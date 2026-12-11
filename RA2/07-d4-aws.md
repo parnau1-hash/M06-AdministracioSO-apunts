@@ -56,11 +56,6 @@ L'esquema esmenta **Terraform** per crear la instància amb codi, igual que Vagr
 
 **Errors habituals.** No tenir Elastic IP i que el DNS apunti a una IP vella. Falta la regla d'HTTP o només hi ha la d'IPv4. SSH obert a tot Internet. `ufw` actiu sense permetre el port 80.
 
-## Què has de lliurar
-
-- Captura de la consola: instància *Running*, Elastic IP associada i regles d'entrada del grup de seguretat.
-- `systemctl status apache2` i `ss -tlpn` per SSH, amb el PID i els processos d'Apache.
-- Si feu servir Terraform, el fitxer `.tf` sense secrets.
 
 ---
 [← Anterior: d.3](06-d3-proxmox.md) · [Inici](README.md) · [Següent: d.5 →](08-d5-isard.md)

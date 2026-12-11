@@ -193,12 +193,6 @@ El WS1 **queda fora** de d.2: l'apartat només demana el programari i la configu
 | El disc de còpies s'omple | Sense retenció | `RETENCIO` i el `find` del guió |
 | `mysqldump: Access denied` | S'executa sense root | Servei com a root (per defecte) |
 
-## Què has de lliurar
-
-- El guió, el `.service` i el `.timer`, i com els has desplegat a les quatre màquines (playbook).
-- `systemctl list-timers` i `journalctl -t copia-programari` de les quatre (millor amb una sola ordre `ansible all`).
-- El llistat de còpies amb data al destí i la prova que la retenció funciona.
-- Una **restauració**: un fitxer de configuració i, si pots, la llista de paquets en una màquina nova.
 
 ---
 [← Anterior: d.1](04-d1-vagrant-maquines.md) · [Inici](README.md) · [Següent: g.1 →](06-g1-copies-proxmox.md)

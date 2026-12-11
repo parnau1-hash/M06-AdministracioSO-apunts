@@ -1,4 +1,4 @@
-[← Anterior: i.1](13-i1-eines-comandes.md) · [Inici](README.md) · [Següent: Abans de lliurar →](15-abans-de-lliurar.md)
+[← Anterior: i.1](13-i1-eines-comandes.md) · [Inici](README.md) · Següent →
 
 # j.1 · Documentar l'estructura i la implantació
 
@@ -36,10 +36,5 @@ flowchart TD
 - **Cap contrasenya** ni dada personal real a la memòria.
 - Els noms del PR1 (WS1, WC1, UD1, US1, GrupX.xxx.yyy).
 
-## Què has de lliurar
-
-- Un capítol de visió de conjunt amb els set elements de la llista.
-- La memòria completa de la RA1 en un PDF únic amb índex.
-
 ---
-[← Anterior: i.1](13-i1-eines-comandes.md) · [Inici](README.md) · [Següent: Abans de lliurar →](15-abans-de-lliurar.md)
+[← Anterior: i.1](13-i1-eines-comandes.md) · [Inici](README.md) · Següent →

@@ -81,11 +81,6 @@ Recorda la configuració de l'esquema: **vmbr0** a 192.168.15X.0/24 (amb DNS 172
 
 **Errors habituals.** VM engegades a mà però sense `onboot`. Tots els convidats amb el mateix ordre (o sense). Clients NFS que arrenquen abans del TrueNAS. Contenidors Docker sense política de reinici. VM gestionades per **HA** (alta disponibilitat): l'HA les engega pel seu compte i no segueix l'ordre.
 
-## Què has de lliurar
-
-- Taula d'ordre d'arrencada justificada (convidat · ID · order · up · down · per què).
-- `qm config` / `pct config` de cada convidat amb `onboot` i `startup` (o captura de les opcions).
-- L'estat dels serveis dins d'almenys tres convidats, inclòs el contenidor Docker amb la seva política de reinici.
 
 ---
 [← Anterior: d.2](05-d2-us2-us3-us4.md) · [Inici](README.md) · [Següent: d.4 →](07-d4-aws.md)

@@ -70,11 +70,6 @@ A la memòria: l'ordre, la sortida de `ss`/`netstat`, una captura del navegador 
 | `channel 2: open failed: administratively prohibited` | El servidor SSH no permet túnels | `AllowTcpForwarding yes` (és el valor per defecte; algú l'ha canviat) |
 | La web diu *connection refused* | Has posat `http://` en lloc de `https://` | Proxmox només serveix HTTPS al 8006 |
 
-## Què has de lliurar
-
-- L'ordre del túnel explicada (entrada, pont, sortida).
-- La prova: `ss -tlnp` (o `netstat`) amb el port 4444 escoltant i una captura del navegador a `https://127.0.0.1:4444` amb la web de Proxmox.
-- Un dibuix del túnel.
 
 ---
 [← Anterior: a.1](02-a1-inventari.md) · [Inici](README.md) · [Següent: a.3 →](04-a3-claus-ansible.md)

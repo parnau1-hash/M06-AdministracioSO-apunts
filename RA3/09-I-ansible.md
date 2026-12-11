@@ -194,12 +194,6 @@ Al final, Ansible mostra el **resum** (*PLAY RECAP*): per a cada màquina, `ok`,
 | `community.general.timezone` no es troba | Versió d'Ansible sense aquesta col·lecció | `ansible.builtin.command: timedatectl set-timezone Europe/Madrid` |
 | La segona execució encara té `changed` | Tasques amb `command`/`shell` sense `creates:` o `changed_when:` | Fes servir mòduls (`apt`, `copy`, `service`) o afegeix-hi les condicions |
 
-## Què has de lliurar
-
-- `ansible all -m ping` amb les quatre màquines responent.
-- L'inventari, `ansible.cfg` i els playbooks, comentats.
-- El *PLAY RECAP* de dues execucions seguides de `site.yml`: la primera amb canvis i la segona amb `changed=0`.
-- La prova final: `destroy` + `up` + desplegament, sense passos manuals.
 
 ---
 [← Anterior: I.1](08-I1-vagrantfile-general.md) · [Inici](README.md) · [Següent: I.2 →](10-I2-us1.md)

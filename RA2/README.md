@@ -2,7 +2,7 @@
 
 Guia de consulta del CFGS ASIX (curs 2026-27). La RA2 és el **gruix del primer projecte**: has d'iniciar, comprovar i documentar els serveis de xarxa de tota la infraestructura en cinc entorns (portàtil, **Vagrant**, CPD Proxmox, AWS i Isard). **No substitueix la rúbrica oficial ni les indicacions del professorat.**
 
-Versió 1.2 · 11/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA2_Guia_alumnat.pdf`](pdf/PR1_M06_RA2_Guia_alumnat.pdf) · Resum: [`RESUM.md`](RESUM.md)
+Versió 1.2 · 11/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA2_Guia.pdf`](pdf/PR1_M06_RA2_Guia.pdf) · Resum: [`RESUM.md`](RESUM.md)
 
 ## Índex
 
@@ -27,11 +27,10 @@ Versió 1.2 · 11/12/2026 · També la tens en PDF: [`pdf/PR1_M06_RA2_Guia_alumn
 | [i.1 · Documentar els serveis gestionats amb Vagrant](16-i1-documentar-vagrant.md) | Una fitxa per servei d'US1–US4 coherent amb el Vagrantfile real |
 | [i.2 · Relació i dependència entre serveis de diferents màquines](17-i2-dependencies.md) | Un mapa de dependències, una matriu i una prova de fallada controlada |
 | [Extra · Documentar la instal·lació de sistemes operatius](18-extra-instal-lacions.md) | Com documentar les cinc instal·lacions: Ubuntu Server, Windows Server, Proxmox, Ubuntu Server a Proxmox i Debian a Isard |
-| [Abans de lliurar · Repàs final de la RA2](19-abans-de-lliurar.md) | Què vol dir que un apartat està acabat i què has de revisar abans de lliurar |
 
 ## Com fer servir aquesta guia
 
-Comença pel [context](00-infraestructura.md) i per la pàgina de [teoria](01-processos-serveis.md): tots els apartats fan servir el vocabulari de processos (PID, senyals, systemd, arrencada). Després segueix l'ordre de la rúbrica. Les pàgines de **Vagrant** (d.2, en tres parts) són les més llargues perquè és on hi ha més feina. Cada pàgina acaba amb **Què has de lliurar**. Substitueix sempre `X` (número de grup), `xxx.yyy`, `grupX` i les adreces d'exemple pels valors del teu grup.
+Comença pel [context](00-infraestructura.md) i per la pàgina de [teoria](01-processos-serveis.md): tots els apartats fan servir el vocabulari de processos (PID, senyals, systemd, arrencada). Després segueix l'ordre de la rúbrica. Les pàgines de **Vagrant** (d.2, en tres parts) són les més llargues perquè és on hi ha més feina. Substitueix sempre `X` (número de grup), `xxx.yyy`, `grupX` i les adreces d'exemple pels valors del teu grup.
 
 ## Fonts
 

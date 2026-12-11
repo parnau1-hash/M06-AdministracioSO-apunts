@@ -26,10 +26,5 @@ Get-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Services\NTDS\Parameters | Selec
 
 **Errors habituals.** Deixar el nivell funcional per defecte sense saber què vol dir; presentar valors que no coincideixen amb la sortida de `Get-ADDomain`.
 
-## Què has de lliurar
-
-- Una taula Paràmetre · Valor · Justificació amb totes les dades anteriors.
-- La sortida de les comandes que demostra cada valor.
-
 ---
 [← Anterior: c.1](03-c1-instal-lacio.md) · [Inici](README.md) · [Següent: d.2 →](05-d2-programari-gpo.md)

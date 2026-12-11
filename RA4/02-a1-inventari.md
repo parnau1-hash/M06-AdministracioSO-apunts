@@ -38,9 +38,6 @@
 - Posar pàgines que no quadren (la taula s'ha fet abans d'acabar la memòria).
 - Confondre el **mètode** (SSH) amb l'**eina** (PuTTY): el mètode és el protocol o el servei; l'eina va a la columna del client.
 
-## Què has de lliurar
-
-- La taula d'inventari amb **tots** els mètodes del teu projecte i les pàgines (instal·lat, configurat, emprat) revisades amb la memòria acabada.
 
 ---
 [← Anterior: Teoria](01-teoria-acces-remot.md) · [Inici](README.md) · [Següent: a.2 →](03-a2-tunel-ssh.md)

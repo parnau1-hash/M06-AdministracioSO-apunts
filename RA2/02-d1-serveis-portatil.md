@@ -71,12 +71,6 @@ Reinicia WS1 (o UD1) i, quan torni, repeteix `Get-Service ... | Select Name, Sta
 
 **Errors habituals.** Servei en marxa però en *Manual* (no torna després del reinici). Confondre el nom visible (*Servidor DNS*) amb el nom curt (`DNS`). DNS de WS1 que no arrenca bé perquè WS1 no té IP fixa. UD2 que arrenca des d'un disc oblidat en lloc de la xarxa.
 
-## Què has de lliurar
-
-- Una taula amb: servei · màquina · nom curt o unitat · tipus d'inici · PID · procés.
-- Les sortides de `Get-Service` i `Get-CimInstance Win32_Service` (o `systemctl status`) **després d'un reinici**.
-- Les dependències d'un servei de WS1 (`-RequiredServices`).
-- La configuració de VirtualBox d'UD2 (sense disc, arrencada per xarxa, MAC).
 
 ---
 [← Anterior: Teoria](01-processos-serveis.md) · [Inici](README.md) · [Següent: d.2 →](03-d2-vagrant.md)

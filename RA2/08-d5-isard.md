@@ -73,11 +73,6 @@ sudo DEBIAN_FRONTEND=noninteractive apt-get install -y iptables-persistent && su
 
 **Errors habituals.** El DHCP escolta a la Default. La interfície de PersonalX no té IP fixa i `isc-dhcp-server` no arrenca. Falten els fitxers de netboot a `/srv/tftp`. El `filename` no correspon al mode d'arrencada de DD1 (BIOS o UEFI).
 
-## Què has de lliurar
-
-- Captura de l'escriptori US2 a Isard amb les dues xarxes.
-- `systemctl status` d'isc-dhcp-server i tftpd-hpa, i `ss -ulpn` amb els ports 67 i 69.
-- La configuració del DHCP i el contingut de `/srv/tftp`.
 
 ---
 [← Anterior: d.4](07-d4-aws.md) · [Inici](README.md) · [Següent: e.1 →](09-e1-apagada-proxmox.md)

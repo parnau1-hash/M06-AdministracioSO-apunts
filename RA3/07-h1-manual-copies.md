@@ -75,11 +75,6 @@ Vegeu la pàgina d.2: `sha256sum -c`, `tar -xzf ... -C /tmp/rest <fitxer>`, `dpk
 - Una restauració **feta** val més que deu pàgines de teoria.
 - Mantén el manual al dia: si canvies l'hora d'una tasca, canvia el manual.
 
-## Què has de lliurar
-
-- El manual (PDF o pàgina de la memòria) amb les vuit seccions.
-- Almenys **dues restauracions fetes seguint el manual**: una VM del CPD a un ID nou i un fitxer d'una VM de Vagrant, amb captures.
-- La taula de proves de restauració omplerta amb dades reals.
 
 ---
 [← Anterior: g.1](06-g1-copies-proxmox.md) · [Inici](README.md) · [Següent: I.1 →](08-I1-vagrantfile-general.md)

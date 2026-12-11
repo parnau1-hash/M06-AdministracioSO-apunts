@@ -46,11 +46,6 @@ Una infraestructura real té sistemes de tots els tipus i no sempre tens el mate
 - Oblidar les **homogènies** i la seva alternativa.
 - Oblidar el **mòbil** o les consoles web.
 
-## Què has de lliurar
-
-- La matriu origen × destí (propietari/lliure, servidor/escriptori, mòbil) amb una **prova real** per fila, si és heterogènia o homogènia i la justificació.
-- Per a les proves homogènies, l'alternativa heterogènia (i, si l'has feta, la prova).
-- Recomanat: almenys una prova real des del mòbil (captura del mòbil).
 
 ---
 [← Anterior: f.4](13-f4-administradors-domini.md) · [Inici](README.md) · [Següent: h.1 →](15-h1-xifratge.md)

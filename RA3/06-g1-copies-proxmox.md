@@ -93,13 +93,6 @@ La còpia de les 20:00 ha d'acabar abans de l'apagada (simulada) de les 21:00. M
 | La còpia del TrueNAS es penja | El TrueNAS és dins de la selecció | Exclou-lo |
 | No s'ha executat a les 20:00 | El node estava apagat | És normal si no hi havia classe. *Repeteix les perdudes* la faria en engegar (no ho recomanem en hores de classe) |
 
-## Què has de lliurar
-
-- Captura de l'emmagatzematge NFS amb el contingut de còpies i estat *active*.
-- Captura de la tasca de còpia (totes les pestanyes) i `cat /etc/pve/jobs.cfg`.
-- Captura del registre d'una execució **programada** (no *Executa ara*), amb l'hora, i de la llista de còpies a l'emmagatzematge.
-- El compte de l'espai: mida real de cada còpia, x 2 còpies, + marge, comparat amb l'espai lliure (`pvesm status`).
-- La justificació de la selecció (per què USP1 i el Redmine, i per què ni WS1P ni el TrueNAS), del mode, de la retenció i de l'hora.
 
 ---
 [← Anterior: d.2](05-d2-copies-programari.md) · [Inici](README.md) · [Següent: h.1 →](07-h1-manual-copies.md)

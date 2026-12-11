@@ -33,11 +33,5 @@ Recorda també instal·lar les **RSAT** a WC1 (les eines per administrar l'AD de
 
 **Errors habituals.** El DNS de WC1 no és WS1; WC1 només té la NAT activa; tornar WC1 a un snapshot antic i trencar el canal segur.
 
-## Què has de lliurar
-
-- La unió de WC1 al domini.
-- La comprovació des del DC (`Get-ADComputer`, DNS).
-- La comprovació des de WC1 (`PartOfDomain`, `Test-ComputerSecureChannel`).
-
 ---
 [← Anterior: g.2](10-g2-sessio-linux.md) · [Inici](README.md) · [Següent: h.2 →](12-h2-client-linux.md)

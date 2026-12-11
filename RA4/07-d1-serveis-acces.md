@@ -61,7 +61,7 @@ Les consoles web ja venen instal·lades i engegades. La «configuració» és de
 
 El servidor SSH ve configurat amb el parell de claus que tries en crear la instància; el **grup de seguretat** ha de permetre el 22 **només** des de les IP que facin falta (RA2).
 
-## Taula per a la memòria *[FICTÍCIA]*
+## Taula resum *[FICTÍCIA]*
 
 | Sistema | Servei | Instal·lat / habilitat | Port i tallafoc | Configuració i justificació |
 |---|---|---|---|---|
@@ -71,11 +71,6 @@ El servidor SSH ve configurat amb el parell de claus que tries en crear la inst�
 | WS1 | OpenSSH Server | Sí (WS2025) / automàtic | 22, OpenSSH-Server-In-TCP | Accés heterogeni des d'UD1 |
 | Proxmox | pveproxy (web) | Sí / per defecte | 8006 | Només per la vmbr0 |
 
-## Què has de lliurar
-
-- La taula sistema | servei | estat | port | configuració, per a **cada** sistema on hi ha accés remot.
-- Les sortides que ho demostren (`systemctl status ssh`, `ss -tlnp`, `sshd -T`, `Get-Service TermService, sshd, WinRM`, regles de tallafoc).
-- La justificació de cada opció de configuració (per què NLA, per què sense contrasenya, etc.).
 
 ---
 [← Anterior: c.1](06-c1-eines-del-so.md) · [Inici](README.md) · [Següent: d.2 →](08-d2-rsat.md)

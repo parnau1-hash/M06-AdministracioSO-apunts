@@ -38,11 +38,6 @@ També ho pots veure a la **interfície web de l'IPMI** (`https://<IP_IPMI>`): e
 
 **Errors habituals.** Una sola foto del servidor apagat, sense hores. Apagar amb el BMC. Deixar l'IPMI accessible des de la xarxa de l'aula amb la contrasenya per defecte.
 
-## Què has de lliurar
-
-- La seqüència amb hores: `power status` abans, ordre d'apagada a Proxmox, `power status` després.
-- L'extracte del SEL o la captura del registre d'esdeveniments de l'IPMI.
-- Una frase que relacioni aquesta prova amb l'e.1 (ordre: serveis → VM → node → maquinari).
 
 ---
 [← Anterior: g.5](14-g5-comprovacio-isard.md) · [Inici](README.md) · [Següent: i.1 →](16-i1-documentar-vagrant.md)

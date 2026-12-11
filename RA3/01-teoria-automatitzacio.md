@@ -168,9 +168,6 @@ Ordres per obtenir informació del sistema (útils als guions i a la documentaci
 
 **Vagrant** i **Ansible** també són automatització: en lloc de programar *quan* es fa una tasca, descriuen *com ha de quedar* una màquina, i l'eina la deixa així. La propietat clau és la **idempotència**: executar-ho dues vegades deixa el mateix resultat (la segona vegada no canvia res). Ho veuràs a les pàgines d.1 i I.
 
-## Què has de lliurar
-
-- No és un apartat de la rúbrica, però a l'examen i a les demostracions et poden preguntar: la diferència entre cron i un timer, què fa `Persistent=true`, com limites qui pot programar tasques i com mires quan s'executarà una tasca.
 
 ---
 [← Anterior: Context](00-infraestructura.md) · [Inici](README.md) · [Següent: b.1 →](02-b1-apagada-proxmox.md)

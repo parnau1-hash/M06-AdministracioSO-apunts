@@ -34,10 +34,5 @@ ldapsearch -LLL -Y GSSAPI -H ldap://ws1.grupX.xxx.yyy \
 
 **Errors habituals.** Buscar el grup per un nom en un idioma que no és el del servidor; limitar la cerca d'equips a una UO i deixar-ne fora; no explicar el filtre.
 
-## Què has de lliurar
-
-- Les tres cerques, cadascuna amb el filtre, la comanda o la configuració gràfica i el resultat.
-- Una frase per a cada cerca que expliqui com funciona el filtre.
-
 ---
 [← Anterior: e.3](07-e3-sessions-remotes.md) · [Inici](README.md) · [Següent: g.1 →](09-g1-sessio-windows.md)

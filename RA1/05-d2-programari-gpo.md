@@ -38,11 +38,5 @@ Get-Package | Where Name -like "*7-Zip*"
 
 **Errors habituals.** Fer servir un `.exe` en lloc d'un MSI; ruta local (`C:\...`) en lloc d'UNC; no reiniciar el client; intentar publicar a un equip.
 
-## Què has de lliurar
-
-- La GPO (nom, on està vinculada i configuració del paquet).
-- La prova a WC1: `gpresult` amb la GPO aplicada i el programa instal·lat.
-- Si cal, l'esdeveniment *MsiInstaller* del visor d'esdeveniments.
-
 ---
 [← Anterior: d.1](04-d1-configuracio-dc.md) · [Inici](README.md) · [Següent: e.1 →](06-e1-dns.md)

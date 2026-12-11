@@ -45,11 +45,6 @@ Get-ADUser apuig -Properties MemberOf | Select-Object -ExpandProperty MemberOf
 
 I una **prova d'accés remot amb cada compte** (que entra on ha d'entrar). Si un compte no ha de poder entrar en un lloc, també ho pots demostrar (per exemple, un usuari normal del domini no pot entrar per RDP al DC).
 
-## Què has de lliurar
-
-- La taula de comptes (compte | sistema | tipus | grup | per a què) amb **tots** els comptes d'accés remot del projecte.
-- La comprovació de cada compte (`id`, `sudo -l -U`, `Get-ADUser`) i una prova d'accés remot amb cadascun.
-- Una frase sobre per què no fas servir `root` ni l'`Administrador` per a l'accés habitual.
 
 ---
 [← Anterior: e.1](09-e1-gestio-serveis.md) · [Inici](README.md) · [Següent: f.2 →](11-f2-proxmox-usuaris.md)

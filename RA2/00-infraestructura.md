@@ -65,12 +65,8 @@ flowchart LR
 
 ### Els apartats de la RA2
 
-La RA2 té **14 apartats ordinaris** (d.1–d.5, e.1, g.1–g.6, i.1, i.2) i **5 apartats Extra** (instal·lació de sistemes operatius). Un apartat està ben fet quan **funciona per a un client, aguanta un reinici i està documentat**. Abans de lliurar, repassa la llista de la pàgina [Abans de lliurar](19-abans-de-lliurar.md).
+La RA2 té **14 apartats ordinaris** (d.1–d.5, e.1, g.1–g.6, i.1, i.2) i **5 apartats Extra** (instal·lació de sistemes operatius). Un servei no està llest fins que **funciona per a un client, aguanta un reinici i està documentat**.
 
-## Què has de lliurar
-
-- Un diagrama de la teva infraestructura de la RA2 amb els cinc entorns, les màquines i les xarxes.
-- La taula d'adreçament real del grup (node, xarxa, adreça, com l'obté).
 
 ---
 ← Anterior · [Inici](README.md) · [Següent: Teoria →](01-processos-serveis.md)

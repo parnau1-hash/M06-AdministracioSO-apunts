@@ -107,9 +107,6 @@ Invoke-Command -ComputerName ws1 -ScriptBlock { Get-Service NTDS, DNS }   # una 
 - Les consoles de gestió (8006, BMC, 3389) **mai** a la xarxa de l'aula ni a Internet sense protecció.
 - Revisar qui ha entrat: `last`, `journalctl -u ssh`, el Visor d'esdeveniments de Windows (4624 inici correcte, 4625 error).
 
-## Què has de lliurar
-
-- No hi ha cap lliurament propi: aquesta pàgina és la base de b.1, h.1 i de totes les justificacions de la memòria.
 
 ---
 [← Anterior: Context](00-infraestructura.md) · [Inici](README.md) · [Següent: a.1 →](02-a1-inventari.md)

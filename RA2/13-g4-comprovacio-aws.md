@@ -46,11 +46,6 @@ curl -I -u usuari:contrasenya https://<domini>/privat/      # 200 amb credencial
 
 **Errors habituals.** Provar amb `curl localhost` dins de la instància. Certificat autosignat presentat com a vàlid. Proves fetes abans de configurar l'Elastic IP.
 
-## Què has de lliurar
-
-- Les sortides dels `curl` des de fora (IPv4, HTTPS i, si en teniu, IPv6) amb l'hora visible.
-- La prova després d'un reinici de la instància.
-- La captura de la prova amb el mòbil per IPv6.
 
 ---
 [← Anterior: g.3](12-g3-comprovacio-proxmox.md) · [Inici](README.md) · [Següent: g.5 →](14-g5-comprovacio-isard.md)

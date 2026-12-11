@@ -54,10 +54,6 @@ Muntes un **domini d'Active Directory** (GrupX.xxx.yyy) a **WS1**, que n'és el 
 | i.1 | a.1 estat del DC comentat · a.2 canvi de nom del DC (o GUI documentat) · a.3 nom alternatiu · b taula de consoles amb ruta absoluta | `dcdiag /v`, `netdom computername` (`/add`, `/makeprimary`, `/remove`, `/enumerate`, `/verify`), `nslookup`, `where` |
 | j.1 | Visió de conjunt del servei | Topologia, UO, AGDLP, GPO, DNS, proves, bibliografia |
 
-## Quan un apartat està ben fet
-
-Quan funciona, l'has provat des d'un client i ho has explicat a la memòria.
-
 ## Cinc errors habituals
 
 1. Clients amb un DNS que no és WS1: no troben el domini.

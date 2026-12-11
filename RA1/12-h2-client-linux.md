@@ -29,11 +29,5 @@ sudo klist -k
 
 **Errors habituals.** Presentar només les proves d'un costat; no tenir el registre DNS d'UD1 a WS1; confondre h.2 (l'equip és membre) amb g.2 (un usuari hi pot entrar).
 
-## Què has de lliurar
-
-- La unió d'UD1 al domini.
-- La comprovació des del DC (`Get-ADComputer UD1`, DNS).
-- La comprovació des d'UD1 (`realm list`, `sssctl domain-status`, `klist -k`).
-
 ---
 [← Anterior: h.1](11-h1-client-windows.md) · [Inici](README.md) · [Següent: i.1 →](13-i1-eines-comandes.md)

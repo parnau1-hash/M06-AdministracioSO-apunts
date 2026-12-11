@@ -90,11 +90,6 @@ Documenta-ho com un experiment: hipòtesi (què esperes que passi), prova, resul
 
 **Errors habituals.** Un diagrama de xarxa físic (cables i xarxes) en lloc d'un de dependències entre serveis. Oblidar la passarel·la. No detectar la dependència circular entre DNS i AD DS a WS1. Cap prova.
 
-## Què has de lliurar
-
-- El diagrama de dependències entre serveis de diferents màquines (de tots els entorns).
-- La matriu (servei · necessita · tipus · efecte si cau).
-- Almenys una fallada controlada documentada com a experiment.
 
 ---
 [← Anterior: i.1](16-i1-documentar-vagrant.md) · [Inici](README.md) · [Següent: Extra →](18-extra-instal-lacions.md)

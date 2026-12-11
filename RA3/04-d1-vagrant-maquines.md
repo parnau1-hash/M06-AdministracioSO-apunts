@@ -83,12 +83,6 @@ vagrant destroy -f && vagrant up # LA PROVA: tot torna igual, sense passos manua
 | El company no pot aixecar el teu projecte | Rutes absolutes o noms del teu portàtil | Variables al principi i rutes relatives (`provision/...`) |
 | Després de `destroy` + `up` falta alguna cosa | Era un canvi fet a mà | Passa'l a la provisió |
 
-## Què has de lliurar
-
-- El Vagrantfile **comentat**, amb les variables al principi i els recursos justificats.
-- `vagrant validate` i `vagrant status` amb les quatre màquines *running*.
-- La prova `vagrant destroy -f` + `vagrant up` sense cap pas manual (captura del final i del temps que triga).
-- Una taula amb la memòria i les CPU de cada màquina i per què.
 
 ---
 [← Anterior: b.2](03-b2-comprovacio-apagada.md) · [Inici](README.md) · [Següent: d.2 →](05-d2-copies-programari.md)

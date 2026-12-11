@@ -192,12 +192,6 @@ vagrant ssh us3 -c "ping -c2 <IP_TRUENAS>"    # US3 arriba al TrueNAS a través 
 | No arribes al Proxmox però sí a US2 | El cable no està connectat, o la targeta del Bridge és la Wi-Fi | `BRIDGE` = la targeta RJ45 |
 | Adreça duplicada a la interna | Dos alumnes amb el mateix bloc | Cada alumne, el seu `ALUMNE` |
 
-## Què has de lliurar
-
-- El Vagrantfile complet i comentat (amb els canvis de la RA3).
-- El fitxer de netplan de br0 i `ip -br address` + `bridge link` a US1.
-- Una prova de trànsit a través del pont: d'US2 o US3 cap al Proxmox o el TrueNAS.
-- Un diagrama de les xarxes de les quatre màquines (pots partir del d'aquesta pàgina).
 
 ---
 [← Anterior: h.1](07-h1-manual-copies.md) · [Inici](README.md) · [Següent: I.2–I.5 →](09-I-ansible.md)

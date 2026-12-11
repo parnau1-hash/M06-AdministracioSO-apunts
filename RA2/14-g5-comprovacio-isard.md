@@ -37,11 +37,6 @@ Després de reiniciar US2: `systemd-analyze critical-chain isc-dhcp-server.servi
 
 **Errors habituals.** No guardar el registre del DHCP i del TFTP (només la captura de l'instal·lador). DD1 que encara té la Default i surt a Internet per allà, no per US2. Oblidar el MASQUERADE persistent.
 
-## Què has de lliurar
-
-- Les línies del registre de DHCP (DHCPACK) i la lectura TFTP mentre arrenca DD1.
-- La captura del menú de l'instal·lador arrencat per xarxa.
-- `ip route` i `tracepath` de DD1 sense la Default.
 
 ---
 [← Anterior: g.4](13-g4-comprovacio-aws.md) · [Inici](README.md) · [Següent: g.6 →](15-g6-apagada-supermicro.md)

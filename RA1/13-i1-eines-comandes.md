@@ -67,12 +67,5 @@ where dsa.msc gpmc.msc dnsmgmt.msc dhcpmgmt.msc dssite.msc domain.msc adsiedit.m
 
 *(Les rutes de la taula són un exemple: escriu les que et doni `where` al teu servidor.)*
 
-## Què has de lliurar
-
-- **a.1**: la sortida de `dcdiag /v` (a l'annex) i el comentari de les proves principals al cos.
-- **a.2**: el canvi de nom amb `netdom` (les quatre ordres i la comprovació) o el canvi per GUI documentat.
-- **a.3**: l'àlies afegit i les sortides de `/enumerate`, `/verify` i `nslookup`.
-- **b**: la taula de consoles completa, amb les rutes comprovades.
-
 ---
 [← Anterior: h.2](12-h2-client-linux.md) · [Inici](README.md) · [Següent: j.1 →](14-j1-documentacio.md)

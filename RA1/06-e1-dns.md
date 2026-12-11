@@ -48,11 +48,5 @@ resolvectl query ws1.grupX.xxx.yyy
 
 **Errors habituals.** Provar només des de WS1; oblidar el reenviador; delegació a US1 sense el registre A de WS1; clients amb el DNS del router.
 
-## Què has de lliurar
-
-- Les zones de WS1, els registres SRV i el reenviador cap a US1.
-- La delegació NS configurada a US1.
-- La resolució d'un registre SRV des de **dos nodes com a mínim** (per exemple WC1 i UD1) i des d'US1.
-
 ---
 [← Anterior: d.2](05-d2-programari-gpo.md) · [Inici](README.md) · [Següent: e.3 →](07-e3-sessions-remotes.md)

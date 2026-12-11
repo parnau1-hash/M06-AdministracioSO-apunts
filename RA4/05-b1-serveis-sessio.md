@@ -42,9 +42,6 @@ Fes-la amb **els serveis que tu has fet servir** a tot el PR1. Aquesta és orien
 - Deixar-se els serveis que no són d'accés remot (DNS, DHCP, TFTP, NFS...): la rúbrica diu **tots** els serveis de xarxa del projecte.
 - No posar cap justificació.
 
-## Què has de lliurar
-
-- La taula amb **tots** els serveis de xarxa del teu projecte, el port, si són orientats a sessió i una justificació per fila.
 
 ---
 [← Anterior: a.3](04-a3-claus-ansible.md) · [Inici](README.md) · [Següent: c.1 →](06-c1-eines-del-so.md)

@@ -106,13 +106,6 @@ Deixa la línia de `/etc/cron.d/apagada-jornada` i espera a les 21:00 d'un dia f
 | La línia temporal de cron no fa res | Hora mal escrita (el **minut** va primer) o ja havia passat | `date '+%H:%M'` i torna-la a escriure amb dos minuts més |
 | El guió no detecta la còpia | La còpia ja ha acabat (VM massa petita) | Fes la prova amb una VM una mica més gran |
 
-## Què has de lliurar
-
-- La sortida de `systemd-analyze calendar` amb les properes execucions.
-- La prova de la línia temporal de cron i de l'execució a mà (`journalctl -t apagada-jornada`).
-- La prova de les dues condicions: `/root/NO_APAGAR` i còpia en curs.
-- La prova de cancel·lació (`shutdown -c`) i la llista d'ordre i temps d'aturada dels convidats.
-- Una conclusió: per què ara pots confiar en la tasca.
 
 ---
 [← Anterior: b.1](02-b1-apagada-proxmox.md) · [Inici](README.md) · [Següent: d.1 →](04-d1-vagrant-maquines.md)

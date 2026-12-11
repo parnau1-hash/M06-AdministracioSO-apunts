@@ -41,11 +41,6 @@ ssh -v apuig@192.168.6X.12 exit 2>&1 | grep -E "kex: algorithm|cipher|Server hos
 ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub         # a US2: l'empremta que el client ha de veure
 ```
 
-## Què has de lliurar
-
-- La taula de fluxos xifrats (flux | mecanisme | comprovació) i la de fluxos en clar amb la justificació o la mitigació.
-- Almenys **dues comprovacions** reals: `ssh -v` amb l'algorisme negociat i l'empremta, i el certificat de la web de Proxmox (o NLA a l'RDP).
-- Recomanat: la captura de `tcpdump` d'un flux en clar comparat amb SSH.
 
 ---
 [← Anterior: g.1](14-g1-proves-heterogenies.md) · [Inici](README.md) · [Següent: i.1 →](16-i1-documentacio.md)

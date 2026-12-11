@@ -35,11 +35,5 @@ Finalment, tanca la sessió i **entra a UD1 a la pantalla gràfica** amb `usuari
 
 **Errors habituals.** `realm discover` no troba res perquè el DNS no és WS1; `realm join` falla per hora desfasada; l'usuari es resol però no es crea el `/home` perquè falta mkhomedir; `sssd.conf` amb permisos diferents de 0600.
 
-## Què has de lliurar
-
-- La configuració prèvia (DNS i hora) i la unió amb `realm`.
-- `getent` o `id` d'un usuari del domini i la seva carpeta personal creada.
-- Una captura de la sessió gràfica a UD1 amb el compte del domini.
-
 ---
 [← Anterior: g.1](09-g1-sessio-windows.md) · [Inici](README.md) · [Següent: h.1 →](11-h1-client-windows.md)

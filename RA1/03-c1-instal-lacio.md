@@ -34,11 +34,5 @@ El **nom NetBIOS** (GRUPX) és el nom curt del domini, el que veuràs a `GRUPX\u
 
 **Errors habituals.** Promoure amb IP dinàmica; DNS del servidor apuntant a un DNS extern; fer servir `asix.local` com a la teoria en lloc del domini del PR1.
 
-## Què has de lliurar
-
-- Els passos de la instal·lació dels rols i la promoció, amb els paràmetres escollits i per què.
-- La prova que WS1 és DC: `Get-ADDomainController` i un resum de `dcdiag`.
-- On has guardat la contrasenya DSRM (sense escriure-la a la memòria).
-
 ---
 [← Anterior: b.1](02-b1-usuaris-grups-gpo.md) · [Inici](README.md) · [Següent: d.1 →](04-d1-configuracio-dc.md)

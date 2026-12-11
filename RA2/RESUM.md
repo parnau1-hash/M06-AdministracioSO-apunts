@@ -68,10 +68,6 @@ Tots els serveis s'han d'instal·lar **des del Vagrantfile** (provisió), no a m
 | i.2 | Mapa i matriu de dependències + fallada controlada | Aturar un servei i observar l'efecte en una altra màquina |
 | Extra | Cinc instal·lacions documentades amb decisions i versió | `lsb_release -a` · `pveversion` · `winver` |
 
-## Quan un apartat està ben fet
-
-14 apartats ordinaris i 5 apartats **Extra**. Un apartat està ben fet quan el servei **arrenqui sol**, que ho **provis des d'un client** i que ho **expliquis**.
-
 ## Cinc errors habituals
 
 1. Fer `start` sense `enable`: després de reiniciar, el servei no hi és.

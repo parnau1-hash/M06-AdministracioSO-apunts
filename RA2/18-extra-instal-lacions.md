@@ -1,4 +1,4 @@
-[← Anterior: i.2](17-i2-dependencies.md) · [Inici](README.md) · [Següent: Abans de lliurar →](19-abans-de-lliurar.md)
+[← Anterior: i.2](17-i2-dependencies.md) · [Inici](README.md) · Següent →
 
 # Extra · Documentar la instal·lació de sistemes operatius
 
@@ -36,9 +36,6 @@ Get-ComputerInfo | Select-Object WindowsProductName, WindowsVersion, OsHardwareA
 
 **Errors habituals.** Captures sense explicació. No dir la versió instal·lada. A Proxmox, oblidar els usuaris i el grup d'administradors que demana l'esquema. Instal·lar Ubuntu a Proxmox amb controladors emulats lents en lloc de VirtIO.
 
-## Què has de lliurar
-
-- Per a cada Extra: objectiu, origen i versió, taula de decisions, post-instal·lació i comprovació.
 
 ---
-[← Anterior: i.2](17-i2-dependencies.md) · [Inici](README.md) · [Següent: Abans de lliurar →](19-abans-de-lliurar.md)
+[← Anterior: i.2](17-i2-dependencies.md) · [Inici](README.md) · Següent →

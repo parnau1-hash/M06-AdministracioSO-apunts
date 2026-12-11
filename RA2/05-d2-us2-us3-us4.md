@@ -331,11 +331,6 @@ radtest alumne1 <contrasenya_de_prova> localhost 0 testing123   # ha de dir Acce
 
 `testing123` és el secret per defecte del client `localhost` (a `clients.conf`). No posis contrasenyes reals a la memòria.
 
-## Què has de lliurar
-
-- Els scripts `us2.sh`, `us3.sh` i `us4.sh` i els seus fitxers de configuració.
-- Per a cada màquina, la taula de serveis amb unitat, port, procés i usuari, i `systemctl is-enabled` + `is-active`.
-- La configuració del DHCP d'US1 per a UD2 (i UD1 si feu FOG).
 
 ---
 [← Anterior: d.2](04-d2-us1.md) · [Inici](README.md) · [Següent: d.3 →](06-d3-proxmox.md)

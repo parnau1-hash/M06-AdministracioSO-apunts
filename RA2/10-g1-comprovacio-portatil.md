@@ -38,11 +38,6 @@ Ordena'ls per hora i veuràs que el DNS i AD DS arrenquen abans que Netlogon, qu
 
 **Errors habituals.** Fer totes les proves des de WS1. WC1 amb un DNS que no és WS1 (no troba el domini, però sí Internet, i sembla que funciona). Captures d'UD2 que no mostren que arrenca per xarxa.
 
-## Què has de lliurar
-
-- Una taula de proves (servei · prova · node · resultat) amb les sortides en text.
-- La prova després d'un reinici de WS1 i la seqüència d'arrencada dels seus serveis (esdeveniments 7036).
-- Les captures de l'arrencada d'UD2 per xarxa.
 
 ---
 [← Anterior: e.1](09-e1-apagada-proxmox.md) · [Inici](README.md) · [Següent: g.2 →](11-g2-comprovacio-vagrant.md)

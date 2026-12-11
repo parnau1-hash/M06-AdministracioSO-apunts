@@ -40,11 +40,5 @@ New-GPO -Name "GPO_Alumnes" | New-GPLink -Target "OU=Alumnes,DC=grupX,DC=xxx,DC=
 
 **Errors habituals.** Deixar tots els usuaris al contenidor *Users*; crear la GPO però no vincular-la; no explicar per què has fet cada UO o grup.
 
-## Què has de lliurar
-
-- El disseny d'UO i la nomenclatura, justificats.
-- La creació d'usuaris, grups i GPO (comandes o captures) i la comprovació (`Get-ADGroupMember`, `gpresult /r`).
-- L'esquema AGDLP aplicat al teu cas.
-
 ---
 [← Anterior: a.1](01-a1-objectes.md) · [Inici](README.md) · [Següent: c.1 →](03-c1-instal-lacio.md)

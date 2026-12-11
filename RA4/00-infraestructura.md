@@ -72,11 +72,6 @@ flowchart LR
 
 Abans de tocar la configuració d'SSH d'una màquina, **deixa una sessió oberta** i fes una **instantània** (`vagrant snapshot save <màquina> abans-ra4`). Si et quedes fora, tens la consola de VirtualBox (o `vagrant ssh`, que fa servir una altra clau) per arreglar-ho.
 
-## Què has de lliurar
-
-- La taula *Qui administra què i com* amb **les teves** màquines, adreces i comptes.
-- Un diagrama dels accessos remots del teu projecte (pots partir del d'aquesta pàgina).
-- L'adreçament real del teu grup (Host-Only, interna, el teu bloc d'adreces, Proxmox).
 
 ---
 ← Anterior · [Inici](README.md) · [Següent: Teoria →](01-teoria-acces-remot.md)

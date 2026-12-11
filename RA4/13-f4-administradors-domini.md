@@ -65,11 +65,6 @@ Aquesta ordre mostra l'hora, l'usuari i l'**adreça d'origen** de cada inici rem
 | *La connexió ha estat denegada perquè el compte no està autoritzat* | L'usuari no és a Administradors del domini | `Get-ADGroupMember` |
 | La segona sessió expulsa la primera | Mateix compte | Comptes diferents |
 
-## Què has de lliurar
-
-- `Get-ADGroupMember` del grup Administradors del domini amb **un usuari per membre**.
-- Captures de les dues connexions (MSTSC des de WC1 i Remmina des d'UD1) amb l'hora.
-- `qwinsta` al principi i uns minuts després, amb les dues sessions actives, i els esdeveniments 4624 (tipus 10) amb l'usuari i l'origen.
 
 ---
 [← Anterior: f.3](12-f3-sessions-simultanies.md) · [Inici](README.md) · [Següent: g.1 →](14-g1-proves-heterogenies.md)
